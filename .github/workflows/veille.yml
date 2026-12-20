@@ -1,0 +1,32 @@
+name: veille
+
+# Regénère la page publique des consultations ouvertes chaque matin.
+# Aucune dépendance externe, aucun secret : données publiques BOAMP (DILA).
+on:
+  schedule:
+    - cron: "20 5 * * *"   # 05:20 UTC = 06:20 Paris (07:20 en été)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Générer la veille
+        run: python3 veille/build_veille.py
+
+      - name: Publier si les données ont changé
+        run: |
+          git config user.name "mika-veille-bot"
+          git config user.email "berry@getmikai.fr"
+          git add veille/index.html veille/feed.xml veille/veille.json
+          if git diff --cached --quiet; then
+            echo "Aucun changement."
+          else
+            git commit -m "veille: $(date -u +%Y-%m-%d) - $(python3 -c "import json;print(json.load(open('veille/veille.json'))['count'])") consultations"
+            git push
+          fi
