@@ -197,6 +197,9 @@ function parseWeights(txt){
     while((m=re.exec(clean))!==null){
       let v=parseInt(m[1],10)+(m[2]?parseInt(m[2],10)/10:0);
       if(v<=0||v>100) continue;
+      // un pourcentage de clause (heures d'insertion, montant, effectifs) n'est pas un poids de critère
+      const tail=clean.slice(re.lastIndex);
+      if(/^\s*(des heures|d'heures|du montant|de la valeur|de l'enveloppe|du prix|de la durée|des effectifs|de son chiffre|en insertion|des salari|du personnel)/i.test(tail)) continue;
       let label=clean.slice(0,m.index).replace(/[,;:\-\u2013\u2014]+$/,"").trim();
       label=label.replace(/^[\s,;:.\-\u2013\u2014]+/,"");
       // keep the tail of long sentences: that's where the criterion name usually sits
