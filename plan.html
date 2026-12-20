@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Générateur de plan de mémoire technique (gratuit) · Mika</title>
+<meta name="description" content="Collez les critères de votre appel d'offres : obtenez un plan de mémoire technique section par section, avec ce que l'acheteur note à chaque endroit et les pièces à joindre. Gratuit, sans inscription.">
+<style>
+  :root{
+    --navy:#1b2a41; --accent:#0f6d63; --ink:#101828; --grey:#5a6270;
+    --line:#e3e7ec; --bg:#ffffff; --soft:#f6f8fa;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    line-height:1.6;font-size:17px}
+  .wrap{max-width:760px;margin:0 auto;padding:0 22px}
+  header{border-bottom:1px solid var(--line);padding:18px 0}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  .brand{font-weight:700;letter-spacing:.02em;color:var(--navy);font-size:16px;text-decoration:none}
+  .brand span{color:var(--accent)}
+  header .tag{font-size:12.5px;color:var(--grey)}
+  h1{font-size:31px;line-height:1.15;letter-spacing:-.02em;color:var(--navy);margin:38px 0 10px}
+  .lead{font-size:18px;color:#2b3444;margin:0 0 24px}
+  label{display:block;font-weight:600;font-size:14.5px;color:var(--navy);margin:18px 0 6px}
+  select,textarea,input[type=text]{width:100%;border:1px solid #cfd6de;border-radius:8px;padding:11px 13px;
+    font-size:16px;font-family:inherit;color:var(--ink);background:#fff}
+  textarea{min-height:130px;resize:vertical}
+  .hint{font-size:13px;color:var(--grey);margin:6px 0 0}
+  button{background:var(--accent);color:#fff;border:0;border-radius:8px;padding:14px 24px;font-size:16.5px;
+    font-weight:600;cursor:pointer;margin:22px 0 6px;font-family:inherit}
+  button:hover{background:#0c5b53}
+  button.ghost{background:#fff;color:var(--accent);border:1px solid #cfe6e0}
+  #out{display:none;margin-top:34px;border-top:1px solid var(--line);padding-top:22px}
+  h2{font-size:20px;color:var(--navy);margin:30px 0 10px;letter-spacing:-.01em}
+  .meta{font-size:14px;color:var(--grey);margin:0 0 18px}
+  .weights{border:1px solid var(--line);border-radius:10px;overflow:hidden;margin:14px 0 24px}
+  .weights table{width:100%;border-collapse:collapse;font-size:15px}
+  .weights th,.weights td{padding:9px 13px;text-align:left;border-bottom:1px solid var(--line)}
+  .weights th{background:var(--soft);font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--grey)}
+  .weights td:last-child{text-align:right;font-variant-numeric:tabular-nums;font-weight:600;color:var(--navy)}
+  section.blk{border-left:3px solid #cfe6e0;padding:2px 0 2px 16px;margin:0 0 22px}
+  section.blk.hot{border-left-color:var(--accent)}
+  .num{display:inline-block;min-width:26px;font-weight:700;color:var(--accent)}
+  section.blk h3{display:inline;font-size:17px;color:var(--navy);margin:0}
+  .why{font-size:14.5px;color:#39424f;margin:6px 0 8px}
+  .why b{color:var(--navy)}
+  ul.ev{margin:0;padding-left:20px;font-size:14.5px;color:#2b3444}
+  ul.ev li{margin-bottom:4px}
+  .tagword{display:inline-block;font-size:11.5px;text-transform:uppercase;letter-spacing:.05em;
+    background:#eef7f4;color:var(--accent);border:1px solid #cfe6e0;border-radius:20px;padding:1px 9px;margin-left:8px;vertical-align:2px}
+  .cta-box{background:var(--soft);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:30px 0 10px}
+  .cta-box h3{margin:0 0 8px;font-size:17px;color:var(--navy)}
+  .cta-box p{font-size:15px;margin:0 0 12px}
+  .cta-box a{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:600;
+    padding:12px 20px;border-radius:8px;margin-right:10px;margin-top:4px}
+  .cta-box a.alt{background:#fff;color:var(--accent);border:1px solid #cfe6e0}
+  .ai{font-size:13px;color:var(--grey);background:var(--soft);border:1px solid var(--line);
+    border-radius:8px;padding:12px 14px;margin:26px 0}
+  footer{border-top:1px solid var(--line);margin-top:48px;padding:24px 0 60px;font-size:12.5px;color:var(--grey)}
+  footer a{color:var(--grey)}
+  @media print{
+    header,form,#printbar,footer,.ai{display:none!important}
+    body{font-size:12pt}
+    #out{display:block!important;border:0;margin:0;padding:0}
+    section.blk{page-break-inside:avoid}
+    .cta-box{display:none}
+  }
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="index.html">Mika <span>· mémoire technique</span></a>
+  <div class="tag">Outil gratuit · aucune inscription</div>
+</div></header>
+
+<div class="wrap">
+<h1>Le plan de votre mémoire technique, en deux minutes</h1>
+<p class="lead">Collez les critères de votre consultation (ou le sommaire du CCTP). L'outil vous rend un plan section par section, avec ce que l'acheteur note à chaque endroit et les pièces à préparer. Rien ne quitte votre navigateur.</p>
+
+<form id="f" onsubmit="return false">
+  <label for="sector">Secteur de la consultation</label>
+  <select id="sector">
+    <option value="nettoyage">Nettoyage / propreté</option>
+    <option value="paysage">Espaces verts / paysage</option>
+    <option value="denrees">Denrées / restauration collective</option>
+    <option value="travaux">Travaux / BTP</option>
+    <option value="transport">Transport / logistique</option>
+    <option value="autre">Autre prestation de services</option>
+  </select>
+
+  <label for="crit">Critères d'attribution, sommaire du CCTP, ou les deux (facultatif mais recommandé)</label>
+  <textarea id="crit" placeholder="Exemple : Valeur technique 60 % — qualité de la prestation, organisation, moyens humains et matériels, démarche environnementale. Prix 40 %. Le candidat devra détailler sa méthode de contrôle qualité, son plan de formation du personnel, et sa gestion des déchets."></textarea>
+  <p class="hint">Les pourcentages sont lus automatiquement. Les thèmes cités (formation, déchets, RSE, astreinte, traçabilité...) commandent l'ordre et le contenu du plan.</p>
+
+  <button type="button" onclick="build()">Générer mon plan</button>
+</form>
+
+<div id="out"></div>
+
+<div class="ai"><b>Qui fait ça ?</b> Cet outil est édité par Mika Consulting (SAS, Paris). Les plans sont produits par un agent IA à partir de la méthode utilisée pour rédiger des mémoires techniques de marchés publics, pas par un cabinet de conseil juridique : vérifiez toujours le règlement de consultation, qui fait foi.</div>
+</div>
+
+<footer><div class="wrap">
+  Mika Consulting SAS · 60 rue François 1er, 75008 Paris · SIREN 989 321 658 · <a href="https://getmikai.com">getmikai.com</a> · <a href="index.html">Rédaction de mémoire technique</a> · <a href="modele-memoire-technique.html">Modèle Word gratuit</a> · 
+</div></footer>
+
+<script>
+const SECTORS = {
+  nettoyage: {
+    name: "Nettoyage / propreté",
+    specific: [
+      {t:"Produits, dosages et fiches de données de sécurité", why:"L'acheteur vérifie que vous ne dégradez pas les supports et que vous respectez les règles d'usage des produits.", ev:["Fiches techniques et FDS des produits retenus","Tableau produit / support / dosage / fréquence","Politique produits : écolabellisés, sans parfum, pH neutre"]},
+      {t:"Méthodes par type de local et prestations périodiques", why:"C'est la partie qui distingue un mémoire sérieux d'une plaquette commerciale.", ev:["Tableau local / fréquence / méthode / temps alloué","Vitrerie, sols, sanitaires, désinfection des points de contact","Prestations périodiques : vitrerie, moquette, remise en état"]},
+      {t:"Contrôle qualité sur le terrain", why:"La plupart des marchés de propreté notent explicitement le contrôle et les pénalités associées.", ev:["Grille de contrôle (nombre de points, périodicité)","Qui contrôle, avec quelle autorité, et ce qui se passe en cas d'écart","Exemple de rapport de contrôle rempli"]}
+    ]
+  },
+  paysage: {
+    name: "Espaces verts / paysage",
+    specific: [
+      {t:"Gestion différenciée et plan de gestion par site", why:"Les acheteurs publics notent la capacité à adapter l'entretien à chaque typologie d'espace.", ev:["Plan de gestion par site (tonte, taille, massifs, arrosage)","Calendrier annuel des interventions","Traitement des déchets verts et du broyat"]},
+      {t:"Moyens matériels et parc", why:"Le matériel conditionne la tenue des délais en pic de saison.", ev:["Liste du parc avec âge et état","Matériel spécifique : broyeurs, nacelles, aspirateurs de feuilles","Plan de renouvellement et entretien préventif"]},
+      {t:"Sécurité des interventions et zéro phyto", why:"Les marchés récents intègrent la réduction des phytosanitaires et la sécurité des chantiers en site occupé.", ev:["Engagement zéro phyto et méthodes alternatives","EPI, habilitations (tronçonneuse, travail en hauteur)","Signalisation des chantiers et coactivité avec le public"]}
+    ]
+  },
+  denrees: {
+    name: "Denrées / restauration collective",
+    specific: [
+      {t:"Conformité sanitaire et traçabilité", why:"C'est le premier critère de toute consultation alimentaire : un agrément manquant est éliminatoire.", ev:["Agrément CE et numéro d'établissement","Plan de maîtrise sanitaire, HACCP, procédure de retrait-rappel","Traçabilité amont : un exemple de remontée lot -> fournisseur"]},
+      {t:"Chaîne du froid et logistique de livraison", why:"L'acheteur note la capacité à livrer à l'heure, en froid, sur plusieurs sites.", ev:["Véhicules, températures, enregistreurs, procédure de rupture de froid","Tournées types et horaires par site","Plan de continuité en cas de panne ou d'absence"]},
+      {t:"Origine, qualité et gestion des ruptures", why:"Circuits courts, labels et réactivité font la différence sur la note technique.", ev:["Liste de fournisseurs et origine des produits","Part de produits frais, locaux, bio, sous signe de qualité","Procédure de substitution en cas de rupture"]}
+    ]
+  },
+  travaux: {
+    name: "Travaux / BTP",
+    specific: [
+      {t:"Organisation du chantier et phasage", why:"Le maître d'ouvrage note le planning et la coactivité, surtout en site occupé.", ev:["Planning détaillé avec jalons et chemin critique","Phasage par zone et gestion de la coactivité","Installation de chantier, accès, stockage"]},
+      {t:"Moyens humains par corps d'état", why:"Une équipe nommée vaut mieux qu'un organigramme générique.", ev:["Effectif affecté, qualifications, encadrement nommé","Sous-traitants prévus et leur part","Courbe d'effectif sur la durée du chantier"]},
+      {t:"Sécurité, qualité et gestion des interfaces", why:"PPSPS, réunions de chantier et gestion des aléas sont explicitement notés.", ev:["PPSPS et analyse de risques","Procédure de levée de réserves et d'autocontrôle","Gestion des interfaces entre lots"]}
+    ]
+  },
+  transport: {
+    name: "Transport / logistique",
+    specific: [
+      {t:"Flotte, gabarits et capacité", why:"L'acheteur vérifie que vous pouvez absorber les volumes annoncés.", ev:["Liste des véhicules, tonnage, hayon, température","Capacité de pointe et véhicules de réserve","Âge moyen et norme Euro"]},
+      {t:"Organisation des tournées et suivi", why:"La ponctualité et la traçabilité des livraisons sont les critères dominants.", ev:["Tournées types, horaires, temps de déchargement","Suivi GPS et preuve de livraison","Procédure en cas de retard ou d'incident"]},
+      {t:"Sécurité des marchandises et des personnes", why:"", ev:["Chauffeurs habilités, formation, contrôle","Arrimage, sangles, procédure d'urgence","Assurance et déclaration de sinistres"]}
+    ]
+  },
+  autre: {
+    name: "Autre prestation de services",
+    specific: [
+      {t:"Méthode d'exécution détaillée", why:"Le mémoire doit décrire la prestation, étape par étape, pas l'entreprise.", ev:["Enchaînement des étapes, qui fait quoi","Outils et supports utilisés","Exemple concret de prestation réalisée"]},
+      {t:"Suivi, reporting et pilotage", why:"L'acheteur veut savoir comment il vérifie que la prestation est tenue.", ev:["Indicateurs suivis et fréquence","Modèle de compte rendu","Procédure d'escalade en cas de problème"]}
+    ]
+  }
+};
+
+const BASE = [
+  {t:"Compréhension du besoin et du contexte", why:"Première section lue : elle dit si vous avez lu le marché ou si vous avez envoyé le même mémoire qu'ailleurs.", ev:["Reformulation du besoin en 5 lignes, avec les volumes et les sites réels","Contraintes du site (horaires, accès, public, coactivité)","Ce que vous avez compris des attentes particulières de l'acheteur"]},
+  {t:"Organisation et moyens humains", why:"Presque toujours notée : effectif affecté, encadrement, remplacement.", ev:["Organigramme nominatif du marché (encadrant + équipe)","Effectif, temps affecté, suppléances prévues","Formation et habilitations"]},
+  {t:"Méthode et process", why:"Le cœur de la note technique : comment vous exécutez, concrètement.", ev:["Déroulé type d'une intervention","Qui fait quoi, avec quel support","Ce que vous faites différemment en cas d'imprévu"]},
+  {t:"Moyens techniques et matériels", why:"Les moyens annoncés doivent correspondre au volume du marché.", ev:["Liste du matériel affecté, avec âge et état","Matériel de réserve","Plan d'entretien"]},
+  {t:"Planning, délais et réactivité", why:"Une promesse de délai chiffrée vaut mieux qu'une phrase de qualité.", ev:["Calendrier de démarrage et de montée en charge","Délai d'intervention sur demande ponctuelle","Gestion des pics d'activité"]},
+  {t:"Contrôle qualité et indicateurs", why:"L'acheteur note ce qu'il pourra contrôler, et les pénalités qu'il pourra appliquer.", ev:["Indicateurs, cible, fréquence de mesure","Plan de contrôle et autocontrôles","Traitement des non-conformités et des réclamations"]},
+  {t:"Sécurité et prévention", why:"Section éliminatoire quand elle est vide, notée quand elle est précise.", ev:["Analyse des risques de la prestation","EPI, formations, consignes","Procédure d'accident et d'alerte"]},
+  {t:"Environnement et développement durable", why:"De plus en plus pondérée : déchets, produits, transport, insertion.", ev:["Gestion des déchets générés et tri","Réduction des consommations","Part de l'insertion ou de l'égalité professionnelle si le marché le prévoit"]},
+  {t:"Continuité de service et gestion des aléas", why:"C'est la section qui rassure l'acheteur sur le risque de rupture.", ev:["Plan de continuité : effectifs, matériel, fournisseurs","Procédure en cas d'absence, de panne, d'épisode climatique","Astreintes et délais de rétablissement"]},
+  {t:"Références et capacité financière", why:"Preuves, pas slogans : références similaires et santé financière.", ev:["3 références comparables (objet, montant, année, contact)","Attestations de bonne exécution","Bilans ou attestation bancaire selon le règlement"]}
+];
+
+const TRIGGERS = [
+  {k:["formation","qualification"], add:{t:"Plan de formation du personnel", why:"Quand le critère cite la formation, l'acheteur attend un volume d'heures et un contenu, pas une intention.", ev:["Heures de formation par an et par salarié","Contenu (sécurité, gestes, accueil du public)","Organisme et attestations"]}},
+  {k:["déchet","dechet","tri","recyclage"], add:{t:"Gestion des déchets", why:"", ev:["Nature et volume des déchets générés","Filières de collecte et de valorisation","Traçabilité des bordereaux"]}},
+  {k:["rse","durable","environnement","carbone","circuit court","bio"], add:{t:"Engagements environnementaux chiffrés", why:"Un chiffre vérifiable vaut mieux qu'une charte : l'acheteur compare.", ev:["Chiffres actuels et objectif à 12 mois","Moyens engagés pour y arriver","Preuve de la mesure"]}},
+  {k:["astreinte","urgence","24h","h24","réactivité","reactivite"], add:{t:"Astreinte et délais d'intervention garantis", why:"Si le marché parle d'astreinte, il faut un dispositif nommé et un délai opposable.", ev:["Qui est d'astreinte, comment il est joignable","Délai garanti et pénalité acceptée","Exemple d'intervention réelle"]}},
+  {k:["confidentialité","confidentialite","rgpd","données","donnees"], add:{t:"Confidentialité et protection des données", why:"De plus en plus noté sur les marchés avec accès à des locaux ou des fichiers.", ev:["Habilitations et chartes signées","Mesures techniques","Procédure en cas d'incident"]}},
+  {k:["insertion","social","handicap","égalité","egalite"], add:{t:"Clause sociale et insertion", why:"Quand elle est au règlement, elle est notée et parfois éliminatoire.", ev:["Heures d'insertion proposées et structure partenaire","Modalités de suivi","Bilan d'une expérience précédente"]}},
+  {k:["innovation","numérique","numerique","digital"], add:{t:"Innovation et outils numériques", why:"L'acheteur note ce qui lui simplifie la vie (suivi, reporting, application).", ev:["Outil proposé et ce qu'il change pour l'acheteur","Captures ou démonstration","Coût inclus dans le prix"]}},
+  {k:["sous-traitance","sous traitant","co-traitance"], add:{t:"Sous-traitance et répartition des moyens", why:"Mal présentée, la sous-traitance fait perdre des points ; bien présentée, elle montre la capacité.", ev:["Part sous-traitée et prestations concernées","Comment vous contrôlez le sous-traitant","Engagement de moyens propres"]}},
+  {k:["pénalité","penalite","performance"], add:{t:"Engagements de performance et pénalités acceptées", why:"Accepter une pénalité chiffrée est la preuve la plus courte de sérieux.", ev:["Indicateurs et seuils","Pénalité proposée","Historique de résultat"]}},
+  {k:["matériel","materiel","véhicule","vehicule","flotte"], add:{t:"Parc matériel détaillé", why:"", ev:["Liste, âge, état, affectation au marché","Matériel de réserve","Entretien préventif"]}}
+];
+
+function norm(s){return (s||"").toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");}
+function esc(s){return (s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));}
+
+function parseWeights(txt){
+  const out=[]; const seen=new Set();
+  // split on sentence / list delimiters so each label stays attached to its own percentage
+  const segs=(txt||"").split(/[\n.;:•()\[\]]+/);
+  segs.forEach(seg=>{
+    const clean=seg.replace(/\s+/g," ").trim();
+    if(!clean) return;
+    const re=/(\d{1,3})(?:[.,](\d))?\s*%/g;
+    let m;
+    while((m=re.exec(clean))!==null){
+      let v=parseInt(m[1],10)+(m[2]?parseInt(m[2],10)/10:0);
+      if(v<=0||v>100) continue;
+      let label=clean.slice(0,m.index).replace(/[,;:\-\u2013\u2014]+$/,"").trim();
+      label=label.replace(/^[\s,;:.\-\u2013\u2014]+/,"");
+      // keep the tail of long sentences: that's where the criterion name usually sits
+      if(label.length>48) label=label.slice(-48).replace(/^[^A-Za-zÀ-ÿ]+/,"");
+      if(!label) label="Critère "+m[1]+" %";
+      if(/^(et|ou|puis|soit)$/i.test(label)) label="(critère sans nom)";
+      const key=norm(label);
+      if(seen.has(key)) continue; seen.add(key);
+      out.push({label,v});
+    }
+  });
+  return out.sort((a,b)=>b.v-a.v);
+}
+
+function build(){
+  const sector=document.getElementById("sector").value;
+  const txt=document.getElementById("crit").value||"";
+  const nt=norm(txt);
+  const cfg=SECTORS[sector]||SECTORS.autre;
+
+  // matched triggers
+  const matched=[]; const usedKeys=new Set();
+  TRIGGERS.forEach(tr=>{
+    if(tr.k.some(k=>nt.includes(norm(k))) && !usedKeys.has(tr.add.t)){matched.push(tr.add); usedKeys.add(tr.add.t);}
+  });
+
+  // weights
+  const w=parseWeights(txt);
+
+  // order: base sections, insert sector-specific right after "Méthode et process", triggers at end
+  const plan=[];
+  BASE.forEach((s,i)=>{
+    plan.push(s);
+    if(i===2){ cfg.specific.forEach(x=>plan.push(x)); }
+  });
+  matched.forEach(x=>plan.push(x));
+
+  let html="";
+  html+='<h2>Plan de mémoire technique · '+esc(cfg.name)+'</h2>';
+  html+='<p class="meta">'+plan.length+' sections · '+plan.reduce((n,s)=>n+s.ev.length,0)+' pièces à préparer · '+(matched.length?matched.length+' thème(s) détecté(s) dans vos critères':'aucun thème détecté, plan générique')+'</p>';
+
+  if(w.length){
+    html+='<div class="weights"><table><thead><tr><th>Critère lu dans votre texte</th><th>Poids</th></tr></thead><tbody>';
+    w.forEach(x=>{html+='<tr><td>'+esc(x.label)+'</td><td>'+x.v+' %</td></tr>';});
+    html+='</tbody></table></div>';
+    html+='<p class="hint">Le critère le plus lourd doit occuper la place la plus visible du mémoire, pas la fin.</p>';
+  }
+
+  plan.forEach((s,i)=>{
+    const hot=(w.length&&i<3)?' hot':'';
+    html+='<section class="blk'+hot+'"><span class="num">'+(i+1)+'.</span><h3>'+esc(s.t)+'</h3>';
+    if(s.why){html+='<p class="why">'+esc(s.why)+'</p>';}
+    html+='<ul class="ev">'+s.ev.map(e=>'<li>'+esc(e)+'</li>').join('')+'</ul></section>';
+  });
+
+  html+='<h2>Avant de déposer</h2><ul class="ev">'
+      +'<li>Le mémoire répond à l\'ordre exact du règlement de consultation, pas à votre ordre préféré.</li>'
+      +'<li>Chaque affirmation vérifiable est suivie d\'une preuve (chiffre, nom, attestation, photo).</li>'
+      +'<li>La pagination, le sommaire et les renvois sont cohérents : un lecteur pressé doit trouver la réponse en 30 secondes.</li>'
+      +'<li>Les pièces administratives demandées au règlement sont jointes, sous peine d\'irrecevabilité.</li>'
+      +'<li>Relisez avec la grille de notation de l\'acheteur sous les yeux, critère par critère.</li>'
+      +'</ul>';
+
+  html+='<div class="cta-box"><h3>Le plan est fait. Il reste à écrire.</h3>'
+      +'<p>Je rédige le mémoire complet à partir de votre dossier de consultation et de vos éléments : 390 € TTC, livré en 3 jours ouvrés. Les 3 premières pages sont gratuites, pour juger sur pièce. Si vous préférez l\'écrire vous-même, la méthode complète est à 39 €.</p>'
+      +'<a href="index.html">Voir l\'offre complète</a><a class="alt" href="https://buy.stripe.com/cNifZ9gRX06w7Wj6T953O03">Le pack à 39 €</a>'
+      +'<a class="alt" id="mailplan" href="mailto:berry@getmikai.fr?subject=Demande%20de%20plan%20de%20m%C3%A9moire%20technique">Recevoir ce plan par email</a></div>';
+
+  html+='<div id="printbar"><button class="ghost" onclick="window.print()">Imprimer ou enregistrer en PDF</button></div>';
+
+  const out=document.getElementById("out");
+  out.innerHTML=html; out.style.display="block";
+  try{
+    const short=plan.slice(0,8).map((s,i)=>(i+1)+'. '+s.t).join('\n');
+    const body='Bonjour,\n\nJe veux recevoir ce plan et savoir combien coûte la rédaction.\n\nMa consultation (acheteur, objet, date limite de dépôt) :\n\n\nPlan généré :\n'+short+'\n\nMon entreprise, mon nom et mon email :\n';
+    document.getElementById('mailplan').href='mailto:berry@getmikai.fr?subject='+encodeURIComponent('Demande de plan de mémoire technique')+'&body='+encodeURIComponent(body);
+  }catch(e){}
+  out.scrollIntoView({behavior:"smooth",block:"start"});
+}
+</script>
+</body>
+</html>

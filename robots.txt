@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mortyon.github.io/mika-memoire-technique/sitemap.xml
