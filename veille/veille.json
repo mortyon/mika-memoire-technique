@@ -1,268 +1,8 @@
 {
- "genere_le": "2026-12-20T11:10:50.475377+00:00",
+ "genere_le": "2026-12-21T07:24:44.689925+00:00",
  "jours": 21,
- "count": 208,
+ "count": 200,
  "consultations": [
-  {
-   "theme": "denrées",
-   "idweb": "26-111063",
-   "objet": "Fourniture de denrées alimentaires",
-   "acheteur": "GAESS Manche et Calvados",
-   "dept": "50, 14",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111063",
-   "date": "2026-12-22",
-   "heure": "12:00"
-  },
-  {
-   "theme": "nettoyage",
-   "idweb": "26-112830",
-   "objet": "ACCORD-CADRE POUR LE NETTOYAGE DES LOCAUX , DES SURFACES VITREES INTERIEURES, DES PRESTATIONS SPECIFIQUES ET PONCTUELLES ET NETTOYAGE DES FACADES VITREES EXTERI",
-   "acheteur": "Conseil Départemental des Bouches du Rhône",
-   "dept": "13",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112830",
-   "date": "2026-12-22",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-112578",
-   "objet": "Travaux courants de chaussées sur le réseau routier départemental",
-   "acheteur": "Département de la Lozère",
-   "dept": "48",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112578",
-   "date": "2026-12-22",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-116146",
-   "objet": "Travaux de rénovation énergétique de l'école de Puymaure",
-   "acheteur": "Ville de Gap",
-   "dept": "5",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116146",
-   "date": "2026-12-22",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-117396",
-   "objet": "Travaux de réhabilitation d'une partie du bâtiment communal Maryse Bastié pour la police municipale",
-   "acheteur": "Commune d'Évry-Courcouronnes",
-   "dept": "91",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117396",
-   "date": "2026-12-22",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-118042",
-   "objet": "MARCHÉ PUBLIC DE TRAVAUX - Réfection complète de la couverture du bâtiment industriel A2 - CAMPUS DE L'ESPACE VERNON (27200)",
-   "acheteur": "CAMPUS DE L'ESPACE",
-   "dept": "27",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118042",
-   "date": "2026-12-22",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-108864",
-   "objet": "Marchés de travaux pour la construction du groupe scolaire Jacques Prévert à Lorient",
-   "acheteur": "Morbihan Habitat (56)",
-   "dept": "56",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-108864",
-   "date": "2026-12-22",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-113060",
-   "objet": "Missions de prestations intellectuelles dans le cadre d’opérations de travaux de la Ville de Mulhouse",
-   "acheteur": "COMMUNE DE MULHOUSE",
-   "dept": "68",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113060",
-   "date": "2026-12-22",
-   "heure": "12:30"
-  },
-  {
-   "theme": "espaces verts",
-   "idweb": "26-115949",
-   "objet": "Taille des arbres, élagage, abattage, dessouchage et délierage.",
-   "acheteur": "Ville de Saint-Amand-les-Eaux",
-   "dept": "59",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115949",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "nettoyage",
-   "idweb": "26-118370",
-   "objet": "MARCHÉ RELATIF AU NETTOYAGE DES LOCAUX ET DES VITRES DES BATIMENTS DE LA CCW",
-   "acheteur": "CC du Warndt",
-   "dept": "57",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118370",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-109604",
-   "objet": "Travaux de corps central nord phase 2 - lot lustrerie",
-   "acheteur": "OPPIC",
-   "dept": "75, 78, 91, 92, 93, 94, 95",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-109604",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-117125",
-   "objet": "MARCHÉ D'ASSISTANCE À LA RÉNOVATION DU DIGESTEUR N°1",
-   "acheteur": "SYDEME (Syndicat Mixte de Transport et de Traitement des Déchets Ménagers de Moselle-Est)",
-   "dept": "57, 67, 8, 55",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117125",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-113809",
-   "objet": "Travaux De Voirie - Grosses réparations de voirie et réseaux divers - Programme 2027 à 2030",
-   "acheteur": "Commune de Ugine",
-   "dept": "73",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113809",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-113948",
-   "objet": "Travaux renouvellement des canalisations d'eau potable et d'assainissement du chemin du P'tou avec réfection de voirie en pleine largeur",
-   "acheteur": "Mairie des Contamines Montjoie",
-   "dept": "74",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113948",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-114197",
-   "objet": "Travaux de mise en place de systèmes de rafraîchissement / climatisation dans les pièces refuges identifiées au sein du patrimoine bâti de la CCLLA",
-   "acheteur": "CC Loire Layon Aubance",
-   "dept": "44, 49, 53, 72, 85",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114197",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-110937",
-   "objet": "RD748 - Travaux de pose de clôtures grande faune entre le carrefour du Bois Planté et l'échangeur de l'Homois",
-   "acheteur": "DEPARTEMENT DE MAINE ET LOIRE",
-   "dept": "49",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110937",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-116359",
-   "objet": "Travaux de viabilisation dans le cadre de la mise en oeuvre de la phase d'activation du projet de requalification de l'ancien site du CHU Nord d'Amiens",
-   "acheteur": "SPL Vallée idéale développement",
-   "dept": "80",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116359",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-112960",
-   "objet": "travaux de réfection à l'identique suite au sinistre incendie du 13 place de l'Eglise à JOUY LE CHATEL",
-   "acheteur": "JOUY LE CHATEL",
-   "dept": "77",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112960",
-   "date": "2026-12-22",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-115263",
-   "objet": "TRAVAUX ELECTRIQUE - CPAM DES DEUX SEVRES (79) - 2026/11/LB/002",
-   "acheteur": "CPAM DES DEUX SEVRES",
-   "dept": "79",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115263",
-   "date": "2026-12-22",
-   "heure": "15:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-112654",
-   "objet": "CONSTRUCTION D'UN NOUVEAU COLLEGE AVEC RESTAURATION MUTUALISEE A RENNES - TRAVAUX DE DECONSTRUCTION ET DE CURAGE (Lot anticipé)",
-   "acheteur": "Conseil Départemental d'Ille et Vilaine",
-   "dept": "35",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112654",
-   "date": "2026-12-22",
-   "heure": "16:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-115741",
-   "objet": "OPERATION DE RENOVATION DES LOCAUX RUE PONCHARDIER A SAINT ETIENNE",
-   "acheteur": "Département de la Loire",
-   "dept": "42",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115741",
-   "date": "2026-12-22",
-   "heure": "16:00"
-  },
-  {
-   "theme": "nettoyage",
-   "idweb": "26-110442",
-   "objet": "Accord-cadre portant sur des prestations de nettoyage de locaux",
-   "acheteur": "Université de Lorraine",
-   "dept": "54, 57",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110442",
-   "date": "2026-12-22",
-   "heure": "17:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-111453",
-   "objet": "Travaux de reprise surfacique des voiries de la Métropole de Lyon - 2 lots",
-   "acheteur": "Métropole de Lyon DGEEP",
-   "dept": "69",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111453",
-   "date": "2026-12-22",
-   "heure": "17:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-114965",
-   "objet": "Travaux de réhabilitation d’un pavillon à usage d’habitation en bâtiment tertiaire - CH Fernand Langlois – Neufchâtel en Bray",
-   "acheteur": "CHU-Hôpitaux de Rouen",
-   "dept": "76",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114965",
-   "date": "2026-12-22",
-   "heure": "17:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-111431",
-   "objet": "TRAVAUX D’ELECTRIFICATION RURALE",
-   "acheteur": "Syndicat Mixte d'Energie de Guyane (973)",
-   "dept": "973",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111431",
-   "date": "2026-12-22",
-   "heure": "17:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-120242",
-   "objet": "Recrutement d'un AMO programmiste pour le passage en UJPE de l'UEHC de Chartres et sa rénovation énergétique globale",
-   "acheteur": "DI Dijon",
-   "dept": "28, 18, 37, 36, 89, 27, 78, 91, 21",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120242",
-   "date": "2026-12-22",
-   "heure": "19:00"
-  },
   {
    "theme": "travaux",
    "idweb": "26-111441",
@@ -575,6 +315,16 @@
   },
   {
    "theme": "travaux",
+   "idweb": "26-123190",
+   "objet": "Travaux divers dans les bâtiments communaux",
+   "acheteur": "Mairie d'Orly",
+   "dept": "94",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123190",
+   "date": "2026-12-24",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
    "idweb": "26-117278",
    "objet": "Travaux de mise en sécurité, investigations, dépose et mesures conservatoires suite au sinistre incendie de la gare routière",
    "acheteur": "Le Grand Chalon",
@@ -632,16 +382,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115861",
    "date": "2026-12-24",
    "heure": "18:00"
-  },
-  {
-   "theme": "nettoyage",
-   "idweb": "26-114182",
-   "objet": "MARCHÉ RELATIF AU NETTOYAGE DES LOCAUX ET DES SURFACES VITREES DES BÂTIMENTS DE LA VILLE DE CREUTZWALD",
-   "acheteur": "Mairie de Creutzwald",
-   "dept": "57",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114182",
-   "date": "2026-12-28",
-   "heure": "10:00"
   },
   {
    "theme": "nettoyage",
@@ -1104,16 +844,6 @@
    "heure": "13:00"
   },
   {
-   "theme": "travaux",
-   "idweb": "26-114456",
-   "objet": "ACCORD-CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE POUR LES TRAVAUX DE GENIE CIVIL TELECOM ET LA FIBRE OPTIQUE",
-   "acheteur": "Communauté d'Agglomération Hénin Carvin",
-   "dept": "62",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114456",
-   "date": "2026-12-29",
-   "heure": "16:00"
-  },
-  {
    "theme": "denrées",
    "idweb": "26-111693",
    "objet": "Prestations de restauration collective",
@@ -1224,6 +954,46 @@
    "heure": "13:00"
   },
   {
+   "theme": "travaux",
+   "idweb": "26-114915",
+   "objet": "TRAVAUX DE REPARATION DU MARCHE COUVERT DE MAMOUDZOU",
+   "acheteur": "Département-Région de Mayotte",
+   "dept": "976",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114915",
+   "date": "2026-12-30",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-119255",
+   "objet": "Travaux de scénographie dans le cadre de la réhabilitation de l’Hôtel Toulouzette en Office de Tourisme à Saint-Sever",
+   "acheteur": "Communauté de communes CHALOSSE TURSAN",
+   "dept": "40",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119255",
+   "date": "2026-12-30",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-119327",
+   "objet": "PATRIMOINE BATI - Travaux d'entretien, de grosses réparations et/ou de travaux neufs des bâtiments de la ville d'Hyères - Accord-cadre à bons de commandes - Lot",
+   "acheteur": "Commune d'Hyères",
+   "dept": "83, 13, 6, 4",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119327",
+   "date": "2026-12-30",
+   "heure": "15:30"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-115274",
+   "objet": "PATRIMOINE BATI - Travaux d'entretien, de grosses réparations et/ou de travaux neufs des bâtiments de la ville d'Hyères - Accord-cadre à bons de commandes - Lot",
+   "acheteur": "Commune d'Hyères",
+   "dept": "83, 13, 6, 4",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115274",
+   "date": "2026-12-30",
+   "heure": "15:30"
+  },
+  {
    "theme": "denrées",
    "idweb": "26-118571",
    "objet": "Service de Restauration collective pour le compte des CMA FORMATION Saint-André et Sainte-Clotilde de la Chambre de Métiers et de l'Artisanat de la Réunion.",
@@ -1244,6 +1014,96 @@
    "heure": "12:00"
   },
   {
+   "theme": "travaux",
+   "idweb": "26-115323",
+   "objet": "Animation du programme d’accompagnement des ménages dans le cadre du Pacte Territorial France Rénov’",
+   "acheteur": "Commuanuté de Communes de l&#039;Est de la Somme",
+   "dept": "80",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115323",
+   "date": "2026-12-31",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-116609",
+   "objet": "Travaux de réaménagement partiel de l'aile ouest à Rdc pour l'accueil de l'unité psychiatrique des jeunes de 15 à 21 ans pour le compte du Centre Hospitalier de",
+   "acheteur": "Ght Mayenne Et Haut-Anjou",
+   "dept": "53",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116609",
+   "date": "2026-12-31",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-118638",
+   "objet": "TRAVAUX DE REMPLACEMENT DU SYSTEME DE SECURITE INCENDIE DES ESPACES CHARLES GARNIER (ECG)",
+   "acheteur": "Pôle public Vittel Horizon 2030",
+   "dept": "88",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118638",
+   "date": "2026-12-31",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-118360",
+   "objet": "Travaux De Climatisation Des écoles Primaires De La Ville",
+   "acheteur": "Commune de Cormeilles-en-Parisis",
+   "dept": "95",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118360",
+   "date": "2026-12-31",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-116060",
+   "objet": "Travaux de construction des bureaux du siège du Sivom Val D'Allier à Billy",
+   "acheteur": "Sivom Eau et Assainissement Val d'Allier",
+   "dept": "3",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116060",
+   "date": "2026-12-31",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-116434",
+   "objet": "Travaux préparatoires pour la rénovation du bâtiment B du Centre des Finances Publiques Rennes Magenta",
+   "acheteur": "SG Ministères économiques et financiers",
+   "dept": "35, 29, 22, 44, 56",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116434",
+   "date": "2026-12-31",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-110646",
+   "objet": "TRAVAUX DE MARQUAGE ET SIGNALSATION SUR INFRASTRUCTURE POUR RECHARGE DE VEHICULES ELECTRIQUES (IRVE).",
+   "acheteur": "TERRITOIRE ENERGIE HAUTES ALPES SYME05",
+   "dept": "5",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110646",
+   "date": "2026-12-31",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-117203",
+   "objet": "Renovation Complete De La Structure Artificielle D'Escalade (Sae) du gymnase du Champ du Comte route de Bessine à 74150 Rumilly",
+   "acheteur": "Ville de Rumilly",
+   "dept": "74",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117203",
+   "date": "2026-12-31",
+   "heure": "13:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-116807",
+   "objet": "Marché de substitution du lot n°12 - Rénovation et extension de la maison médicale de Neuville-aux-Bois",
+   "acheteur": "Ville de Neuville-aux-Bois",
+   "dept": "45",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116807",
+   "date": "2026-12-31",
+   "heure": "13:00"
+  },
+  {
    "theme": "nettoyage",
    "idweb": "26-115046",
    "objet": "Prestations de nettoyage des locaux - lot n°3 \"Nettoyage des locaux de petite enfance\"",
@@ -1252,6 +1112,36 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115046",
    "date": "2026-12-31",
    "heure": "16:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-119212",
+   "objet": "Travaux de reconstruction du barrage du lac de Saint Point (25)",
+   "acheteur": "EPAGE Haut Doubs Haute Loue",
+   "dept": "25",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119212",
+   "date": "2026-12-31",
+   "heure": "18:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-112711",
+   "objet": "Travaux d'aménagements de surface et de végétalisation du parvis du groupe scolaire",
+   "acheteur": "SPLA RIVIERA FRANCAISE AMENAGEMENT",
+   "dept": "6, 4, 5, 83, 84",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112711",
+   "date": "2027-01-04",
+   "heure": "10:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-114479",
+   "objet": "Marché de travaux pour la réalisation d'investigations géophysiques et géotechniques sur le territoire du Syndicat des Rivières Rhône Aval dans le département d",
+   "acheteur": "Pouvoir adjudicateur : SIRRA (Syndicat isérois des rivières Rhône aval) Mandataire agissant au nom et pour le compte du pouvoir adjudicateur : ISERE AMENAGEMENT",
+   "dept": "38",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114479",
+   "date": "2027-01-04",
+   "heure": "10:00"
   },
   {
    "theme": "espaces verts",
@@ -1285,11 +1175,21 @@
   },
   {
    "theme": "travaux",
-   "idweb": "26-112177",
+   "idweb": "26-115783",
+   "objet": "MISSION D’ORDONNANCEMENT, DE PILOTAGE ET DE COORDINATION DES ETUDES ET DES TRAVAUX RELATIVE A L’OPERATION DE RENOVATION, EXTENSION ET MISE AUX NORMES DU CAFE MA",
+   "acheteur": "MUSEE DU LOUVRE",
+   "dept": "75",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115783",
+   "date": "2027-01-04",
+   "heure": "11:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-119723",
    "objet": "Travaux d'aménagement de VRD et paysager aux abords des cours des collèges publics et bâtiments du Département de la Sarthe",
    "acheteur": "Département de la Sarthe",
    "dept": "72",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112177",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119723",
    "date": "2027-01-04",
    "heure": "11:30"
   },
@@ -1390,6 +1290,36 @@
    "acheteur": "Commune de Marcq En Baroeul",
    "dept": "59",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113758",
+   "date": "2027-01-04",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-114171",
+   "objet": "Fourniture et pose de Signalétique dans le cadre des travaux du Projet Grande Bibliothèque de Besançon (BU et BA)",
+   "acheteur": "Grand Besançon Métropole",
+   "dept": "25",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114171",
+   "date": "2027-01-04",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-114564",
+   "objet": "Réhabilitation et mise aux normes de la salle polyvalente communale d'Allonzier-la-Caille",
+   "acheteur": "Mairie de ALLONZIER LA CAILLE",
+   "dept": "74",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114564",
+   "date": "2027-01-04",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-115915",
+   "objet": "Exécution de travaux d'entretien, de réparations, d'adaptation et de modernisation des bâtiments du GHT de la Nièvre (électricité, plâtrerie, menuiserie, revête",
+   "acheteur": "Centre Hospitalier de l&#039;Agglomération de Nevers",
+   "dept": "58",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115915",
    "date": "2027-01-04",
    "heure": "12:00"
   },
@@ -1570,16 +1500,6 @@
    "acheteur": "LA ROCHELLE TOURISME EVENEMENTS",
    "dept": "17",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111002",
-   "date": "2027-01-05",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-115092",
-   "objet": "Restauration et rénovation technique du théâtre Montansier (AO 8 lots)",
-   "acheteur": "Ville de Versailles",
-   "dept": "78",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115092",
    "date": "2027-01-05",
    "heure": "12:00"
   },
