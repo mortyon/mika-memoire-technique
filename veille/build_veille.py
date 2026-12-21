@@ -231,7 +231,9 @@ def build_html(rows, days, stamp):
           "Aucune donnée personnelle. Aucun conseil juridique : seul le dossier de "
           "consultation fait foi.</p>",
           "<p><a href='https://mortyon.github.io/mika-memoire-technique/'>Rédaction du "
-          "mémoire technique</a> · <a href='feed.xml'>RSS</a></p>",
+          "mémoire technique</a> · <a href='https://mortyon.github.io/mika-memoire-technique/"
+          "veille-marque-blanche/'>Recevoir cette veille chaque lundi à votre nom (29 € TTC/mois)</a>"
+          " · <a href='feed.xml'>RSS</a></p>",
           "<p><img src='https://hits.sh/mortyon.github.io/mika-memoire-technique/veille.svg' "
           "alt='vues' width='48' height='20'></p>",
           "</footer>",
