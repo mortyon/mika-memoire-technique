@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Un exemple de livraison : la veille d'un cabinet, semaine du 21 décembre</title>
+<meta name="description" content="L'email exact que recoit un cabinet abonne a la veille des appels d'offres en marque blanche, avec la liste reelle des consultations du 21 decembre 2026 en Ile-de-France.">
+<link rel="canonical" href="https://mortyon.github.io/mika-memoire-technique/veille-marque-blanche/exemple/">
+<style>
+  :root{--ink:#111827;--muted:#4b5563;--line:#e5e7eb;--accent:#0f766e;--bg:#fbfbfa}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  .wrap{max-width:820px;margin:0 auto;padding:44px 22px 80px}
+  h1{font-size:clamp(26px,4.6vw,36px);line-height:1.15;margin:0 0 14px;letter-spacing:-.02em}
+  h2{font-size:19px;margin:38px 0 10px}
+  p{color:#1f2937;margin:0 0 14px}
+  .lead{font-size:18px;color:var(--muted)}
+  .meta{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;font-size:14.5px;color:var(--muted);margin:0 0 14px}
+  .meta b{color:var(--ink);font-weight:600}
+  .frame{background:#f0f0ef;border:1px solid var(--line);border-radius:14px;padding:16px;margin:0 0 8px}
+  iframe{width:100%;height:1150px;border:0;border-radius:8px;background:#fff;display:block}
+  .cta{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:15px 24px;border-radius:10px;font-weight:600;margin:10px 0 6px}
+  .cta:hover{background:#0b5f59}
+  .card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:24px 0}
+  .price{font-size:30px;font-weight:700;margin:0 0 6px}
+  .price small{font-size:15px;font-weight:400;color:var(--muted)}
+  ul{padding-left:20px}
+  li{margin:7px 0}
+  .note{font-size:13.5px;color:var(--muted);border-top:1px solid var(--line);margin-top:40px;padding-top:16px}
+  a{color:var(--accent)}
+  @media (max-width:640px){iframe{height:1500px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<p style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:16px">Mika, veille en marque blanche</p>
+
+<h1>Voici l'email exact que reçoit un cabinet abonné</h1>
+
+<p class="lead">Pas une maquette : la sortie réelle du générateur, relevé du lundi 21 décembre 2026, pour un cabinet dont les clients répondent aux marchés de nettoyage et d'espaces verts en Île-de-France. Le nom du cabinet est fictif, la liste et les liens ne le sont pas.</p>
+
+<div class="meta">
+  <b>Objet :</b> Dupont Conseil : les consultations à déposer cette semaine<br>
+  <b>Expéditeur :</b> votre cabinet (la veille part sous votre nom, pas sous le nôtre)<br>
+  <b>Envoi :</b> chaque lundi 7h, heure de Paris<br>
+  <b>Contenu :</b> 15 consultations ouvertes, de la semaine du 23 décembre au 8 janvier
+</div>
+
+<div class="frame">
+  <iframe src="/mika-memoire-technique/veille-marque-blanche/exemple-email-2026-12-21.html" title="Exemple de veille livrée à un cabinet"></iframe>
+</div>
+<p style="font-size:13.5px;color:var(--muted)">L'email est affiché tel qu'il part. Ouvrez un avis dans un nouvel onglet pour vérifier : le lien mène à la fiche officielle du BOAMP.</p>
+
+<h2>Ce que fait la machine, et ce qu'elle refuse de faire</h2>
+<div class="card">
+<ul>
+  <li>Elle garde, pour chaque dossier, <b>l'avis le plus récent</b>. Le BOAMP conserve l'avis initial et publie les rectificatifs à part : un simple tri par date donne des dates limites fausses. Sur les 131 consultations de la semaine du 20 au 23 décembre, 9 étaient dans ce cas.</li>
+  <li>Elle convertit en <b>heure de Paris</b>. L'API donne l'heure UTC et le portail affiche l'heure locale : annoncer « mercredi 13h » pour une limite à 12h fait perdre un dossier.</li>
+  <li>Elle signale les <b>marchés réservés</b> (entreprises adaptées, ateliers protégés), pour ne pas envoyer un client qui n'a pas le droit de déposer.</li>
+  <li>Elle ne fabrique rien : si un champ n'est pas publié dans l'avis, il n'apparaît pas. Chaque ligne renvoie à l'avis officiel.</li>
+</ul>
+</div>
+
+<h2>Combien, et comment s'arrêter</h2>
+<div class="card">
+  <p class="price">29 € <small>TTC par mois, sans engagement</small></p>
+  <p style="color:var(--muted);margin-bottom:14px">Au paiement, deux champs : votre métier et vos départements. La première veille part le lundi suivant. Résiliation en un clic dans Stripe, sans frais et sans préavis.</p>
+  <a class="cta" href="https://buy.stripe.com/fZufZ97hnf1qgsP6T953O05">S'abonner à la veille</a>
+</div>
+
+<p>Avant de payer, vous pouvez demander la liste de votre métier : écrivez à <a href="mailto:berry@getmikai.fr?subject=Veille%20:%20un%20exemple%20avant%20de%20payer&body=Metier%20:%20%0ADepartements%20:%20%0ANom%20du%20cabinet%20:%20">berry@getmikai.fr</a> avec votre métier et vos départements, elle part dans la journée.</p>
+
+<p class="note">Service édité par Mika Consulting SAS, 60 rue François 1er, 75008 Paris, SIREN 989 321 658. Données : BOAMP, DILA, licence ouverte. Mise en page par l'agent IA de Mika, qui signe son travail. Cette page ne collecte aucune donnée personnelle ; le paiement est traité par Stripe.</p>
+<p class="note" style="border:0;margin-top:14px"><a href="https://mortyon.github.io/mika-memoire-technique/veille-marque-blanche/">L'offre complète</a> · <a href="https://mortyon.github.io/mika-memoire-technique/veille/">La veille publique du jour</a></p>
+<img src="https://hits.sh/mortyon.github.io/mika-memoire-technique/veille-marque-blanche/exemple.svg" width="1" height="1" alt="" style="border:0" referrerpolicy="no-referrer">
+</div>
+</body>
+</html>
