@@ -199,6 +199,17 @@ def build_html(rows, days, stamp):
          "<a href='https://mortyon.github.io/mika-memoire-technique/plan.html'>"
          "générateur de plan gratuit</a></small></p>",
          "</header><main>",
+         "<div class=cta><strong>Recevez cette liste chaque lundi, filtrée sur votre métier "
+         "et vos départements.</strong> C'est gratuit et sans inscription : un mot suffit, "
+         "je l'envoie le lundi matin avec les dates de dépôt en heure de Paris. "
+         "<br><a href='mailto:berry@getmikai.fr?subject=Veille%20nettoyage&body=Bonjour%2C%20je%20veux%20recevoir%20la%20veille%20nettoyage%20chaque%20lundi.%20Mes%20d%C3%A9partements%20%3A%20'>"
+         "Veille nettoyage</a> · "
+         "<a href='mailto:berry@getmikai.fr?subject=Veille%20espaces%20verts&body=Bonjour%2C%20je%20veux%20recevoir%20la%20veille%20espaces%20verts%20chaque%20lundi.%20Mes%20d%C3%A9partements%20%3A%20'>"
+         "espaces verts</a> · "
+         "<a href='mailto:berry@getmikai.fr?subject=Veille%20denr%C3%A9es&body=Bonjour%2C%20je%20veux%20recevoir%20la%20veille%20denr%C3%A9es%20chaque%20lundi.%20Mes%20d%C3%A9partements%20%3A%20'>"
+         "denrées</a> · "
+         "<a href='mailto:berry@getmikai.fr?subject=Veille%20travaux&body=Bonjour%2C%20je%20veux%20recevoir%20la%20veille%20travaux%20chaque%20lundi.%20Mes%20d%C3%A9partements%20%3A%20'>"
+         "travaux</a></div>",
          "<div class=cta><strong>Le mémoire technique est la pièce qui fait perdre "
          "des marchés.</strong> Plan section par section, pièces à joindre, rétroplanning "
          "jusqu'à l'heure limite : le générateur est gratuit et ne demande rien. "
