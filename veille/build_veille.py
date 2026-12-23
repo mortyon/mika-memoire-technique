@@ -196,6 +196,7 @@ def build_html(rows, days, stamp):
          "<p class=lead><small>Relevé du " + stamp + " · "
          f"{len(rows)} consultations ouvertes · "
          "<a href='feed.xml'>flux RSS</a> · "
+         "<a href='../marches/'>les mêmes consultations par département</a> · "
          "<a href='https://mortyon.github.io/mika-memoire-technique/plan.html'>"
          "générateur de plan gratuit</a></small></p>",
          "</header><main>",
