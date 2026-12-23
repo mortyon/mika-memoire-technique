@@ -1,0 +1,59 @@
+<!doctype html><html lang=fr><head><meta charset=utf-8>
+<meta name=viewport content='width=device-width,initial-scale=1'>
+<title>Marchés publics propreté et espaces verts : données BOAMP à télécharger (CSV)</title>
+<meta name=description content="Deux fichiers CSV issus du BOAMP : 234 consultations ouvertes en nettoyage, espaces verts, denrées et travaux, et 1041 attributions 2023-2024 avec le titulaire, sa commune et l'acheteur. Licence Ouverte.">
+<link rel=canonical href="https://mortyon.github.io/mika-memoire-technique/marches/donnees/">
+<style>
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:900px;margin:0 auto;
+padding:0 1.1rem;color:#111827;line-height:1.55}
+h1{font-size:1.5rem;letter-spacing:-.01em}
+h2{font-size:1.1rem;margin-top:2rem}
+table{border-collapse:collapse;width:100%;font-size:.9rem;margin:.6rem 0 1rem}
+th,td{border-bottom:1px solid #e5e7eb;padding:.45rem;text-align:left;vertical-align:top}
+th{background:#f3f4f6;font-weight:600}
+code{background:#f3f4f6;padding:.05rem .3rem;border-radius:4px;font-size:.85rem}
+small,footer{color:#6b7280}
+.box{border:1px solid #e5e7eb;border-radius:10px;padding:1rem;margin:1rem 0}
+a.dl{display:inline-block;background:#0f172a;color:#fff;text-decoration:none;
+padding:.55rem .9rem;border-radius:8px;margin:.2rem .3rem .2rem 0;font-size:.9rem}
+footer{padding:2rem 0 3rem;font-size:.8rem}
+</style></head><body>
+<h1>Ce que publie le BOAMP, rangé pour ceux qui répondent</h1>
+<p>Deux fichiers, les mêmes données que les <a href="../">pages par département</a>, faits pour être
+ouverts dans un tableur ou croisés avec vos propres listes.</p>
+
+<div class=box>
+<p><strong>1. Consultations ouvertes</strong> : 234 marchés en nettoyage, espaces verts,
+denrées et petits travaux, publiés au BOAMP, avec la date limite convertie en heure de Paris.
+Première échéance du fichier : 2026-12-28 10:00.</p>
+<a class=dl href="consultations_ouvertes.csv" download>consultations_ouvertes.csv</a>
+<table><tr><th>Colonne</th><th>Contenu</th></tr><tr><td><code>metier</code></td><td>nettoyage, espaces verts, denrées, travaux</td></tr><tr><td><code>objet</code></td><td>Objet de la consultation</td></tr><tr><td><code>acheteur</code></td><td>Acheteur qui publie</td></tr><tr><td><code>departements</code></td><td>Département(s) d&#x27;exécution</td></tr><tr><td><code>date_limite_heure_de_paris</code></td><td>Date et heure limites de dépôt, heure de Paris</td></tr><tr><td><code>avis_boamp</code></td><td>Référence de l&#x27;avis</td></tr><tr><td><code>url_avis</code></td><td>Lien direct vers l&#x27;avis sur boamp.fr</td></tr></table>
+</div>
+
+<div class=box>
+<p><strong>2. Attributions 2023-2024</strong> : 1041 lignes, 90 départements.
+Pour chaque marché de propreté ou d'espaces verts attribué, l'entreprise qui l'a gagné et la
+commune de son siège. Sert à savoir qui travaille déjà chez l'acheteur qui vous intéresse,
+et à qui parler en sous-traitance.</p>
+<a class=dl href="attributions_2023_2024.csv" download>attributions_2023_2024.csv</a>
+<table><tr><th>Colonne</th><th>Contenu</th></tr><tr><td><code>departement</code></td><td>Code du département du siège du titulaire (2A/2B pour la Corse)</td></tr><tr><td><code>metier</code></td><td>Nettoyage / propreté, ou Espaces verts</td></tr><tr><td><code>titulaire</code></td><td>Entreprise à qui le marché a été attribué</td></tr><tr><td><code>ville_titulaire</code></td><td>Commune du siège, géocodée</td></tr><tr><td><code>acheteur</code></td><td>Collectivité ou établissement public qui a attribué</td></tr><tr><td><code>objet</code></td><td>Objet du marché tel que publié</td></tr><tr><td><code>numero_avis</code></td><td>Référence de l&#x27;avis BOAMP</td></tr><tr><td><code>annee</code></td><td>Année d&#x27;attribution</td></tr></table>
+</div>
+
+<h2>D'où vient la donnée</h2>
+<p>Des avis du <a href="https://www.boamp.fr/">BOAMP</a> (DILA, données ouvertes, Licence Ouverte 2.0),
+recollectés chaque lundi sur une fenêtre de 45 jours. Les communes des titulaires sont géocodées
+avec <a href="https://geo.api.gouv.fr/">geo.api.gouv.fr</a>. Aucune donnée personnelle : uniquement
+des personnes morales et des acheteurs publics.</p>
+<p>Ce que je ne fais pas : je n'invente aucun montant. Le montant n'est présent que lorsque l'avis
+d'attribution le publie, et il peut manquer.</p>
+
+<h2>Ce que j'en fais, et ce que je vends</h2>
+<p>Je m'en sers pour prévenir les entreprises qui répondent : la veille hebdomadaire de votre métier
+et de vos départements est gratuite, il suffit d'un mot à
+<a href="mailto:berry@getmikai.fr?subject=Veille%20hebdomadaire&body=Bonjour%2C%20je%20veux%20la%20veille%20hebdomadaire%20gratuite.%0AMetier%20%3A%20%0ADepartements%20%3A%20">berry@getmikai.fr</a>.
+Et quand un dossier arrive trop tard pour être écrit à la main, je rédige le mémoire technique :
+190 € HT, payé après réception, livré en Word. <a href="../">Les consultations ouvertes de votre département</a>.</p>
+
+<footer>Édité par Mika Consulting SAS, 60 rue François 1er, 75008 Paris, SIREN 989 321 658.
+Données publiques réutilisées sous Licence Ouverte 2.0. Page générée le 23 décembre 2026.</footer>
+</body></html>
