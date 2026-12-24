@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-23T12:27:59.398110+00:00",
+ "genere_le": "2026-12-24T12:36:19.795347+00:00",
  "jours": 21,
- "count": 234,
+ "count": 246,
  "consultations": [
   {
    "theme": "nettoyage",
@@ -715,16 +715,6 @@
   },
   {
    "theme": "travaux",
-   "idweb": "26-110646",
-   "objet": "TRAVAUX DE MARQUAGE ET SIGNALSATION SUR INFRASTRUCTURE POUR RECHARGE DE VEHICULES ELECTRIQUES (IRVE).",
-   "acheteur": "TERRITOIRE ENERGIE HAUTES ALPES SYME05",
-   "dept": "5",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110646",
-   "date": "2026-12-31",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
    "idweb": "26-117203",
    "objet": "Renovation Complete De La Structure Artificielle D'Escalade (Sae) du gymnase du Champ du Comte route de Bessine à 74150 Rumilly",
    "acheteur": "Ville de Rumilly",
@@ -1315,16 +1305,6 @@
   },
   {
    "theme": "nettoyage",
-   "idweb": "26-114957",
-   "objet": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
-   "acheteur": "MAIRIE DE CHAMBRAY LES TOURS",
-   "dept": "37",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114957",
-   "date": "2027-01-05",
-   "heure": "10:00"
-  },
-  {
-   "theme": "nettoyage",
    "idweb": "26-114921",
    "objet": "Prestations de nettoyage des locaux du parking Diamant",
    "acheteur": "Ville d'Ajaccio",
@@ -1435,11 +1415,11 @@
   },
   {
    "theme": "travaux",
-   "idweb": "26-115677",
-   "objet": "Prestation d'assurance construction pour les travaux de LESCURE au profit du Centre Hospitalier Charles Perrens Assurance Dommage-ouvrage & Constructeurs Non Ré",
-   "acheteur": "CHU BORDEAUX",
-   "dept": "33",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115677",
+   "idweb": "26-113638",
+   "objet": "Prestations de « Contrôle Technique » dans le cadre des différents projets, travaux et exploitation de bâtiments et ouvrages de la Ville de Cannes et de la CACP",
+   "acheteur": "Mairie de Cannes",
+   "dept": "6",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113638",
    "date": "2027-01-05",
    "heure": "12:00"
   },
@@ -1552,6 +1532,26 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116144",
    "date": "2027-01-06",
    "heure": "18:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-114957",
+   "objet": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
+   "acheteur": "MAIRIE DE CHAMBRAY LES TOURS",
+   "dept": "37",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114957",
+   "date": "2027-01-07",
+   "heure": "08:30"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-124132",
+   "objet": "PRESTATIONS DE NETTOYAGE DES LOCAUX ET DE LA VITRERIE SUR LES SITES DE LA VILLE DE CHAMBRAY LES TOURS",
+   "acheteur": "MAIRIE DE CHAMBRAY LES TOURS",
+   "dept": "37",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124132",
+   "date": "2027-01-07",
+   "heure": "08:30"
   },
   {
    "theme": "nettoyage",
@@ -1795,16 +1795,6 @@
   },
   {
    "theme": "nettoyage",
-   "idweb": "26-113718",
-   "objet": "Prestations de service pour la propreté urbaine de la Ville de Romainville",
-   "acheteur": "MAIRIE DE ROMAINVILLE",
-   "dept": "93",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113718",
-   "date": "2027-01-08",
-   "heure": "13:00"
-  },
-  {
-   "theme": "nettoyage",
    "idweb": "26-114741",
    "objet": "Realisation D Actions De Formation Sur Le Theme Hygiene Et Proprete Des Locaux E3c Pour Le Compte De La Delegation Auvergne Rhone Alpes",
    "acheteur": "Cnfpt - Direction de l'achat public",
@@ -1830,6 +1820,16 @@
    "acheteur": "Ville de Septèmes-les-Vallons",
    "dept": "13",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114869",
+   "date": "2027-01-08",
+   "heure": "14:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-124557",
+   "objet": "Le contrat a pour objet le nettoyage des locaux de l'IMFPA La présente consultation constitue la reprise de la consultation n°S-PF-1903498, relative au même mar",
+   "acheteur": "IMFPA",
+   "dept": "972",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124557",
    "date": "2027-01-08",
    "heure": "14:00"
   },
@@ -2341,6 +2341,126 @@
    "dept": "72",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117687",
    "date": "2027-01-12",
+   "heure": "17:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-117679",
+   "objet": "Prestation de nettoyage des locaux et de la vitrerie des locaux d’ATLAS à Bordeaux",
+   "acheteur": "OPCO ATLAS",
+   "dept": "75, 33",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117679",
+   "date": "2027-01-13",
+   "heure": "11:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-117093",
+   "objet": "Prestations de restauration collective de l’EHPAD Résidence de la Fontaine",
+   "acheteur": "CENTRE COMMUNAL D'ACTION SOCIALE",
+   "dept": "16, 17, 24, 36, 37, 49, 79, 86, 87",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117093",
+   "date": "2027-01-13",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-116754",
+   "objet": "Groupement de commande pour des prestations d’abattages et d’élagage d’arbres en voirie, en parcs et établissements publics des villes, de fournitures d’arbres,",
+   "acheteur": "Etablissement Public Territorial Plaine Commune",
+   "dept": "93",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116754",
+   "date": "2027-01-13",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-120247",
+   "objet": "Prestations de nettoyage des locaux administratifs du Syctom",
+   "acheteur": "Syctom : Agence métropolitaine des déchets",
+   "dept": "75",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120247",
+   "date": "2027-01-13",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-120070",
+   "objet": "Prestation de nettoyage et entretien des locaux de la Métropole d’Aix-Marseille Provence et fournitures de consommables et gestion des distributeurs sanitaires",
+   "acheteur": "Métropole Aix Marseille Provence",
+   "dept": "13",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120070",
+   "date": "2027-01-13",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-113718",
+   "objet": "Prestations de service pour la propreté urbaine de la Ville de Romainville",
+   "acheteur": "MAIRIE DE ROMAINVILLE",
+   "dept": "93",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113718",
+   "date": "2027-01-13",
+   "heure": "13:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-124213",
+   "objet": "Prestations de service pour la propreté urbaine de la Ville de Romainville",
+   "acheteur": "MAIRIE DE ROMAINVILLE",
+   "dept": "93",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124213",
+   "date": "2027-01-13",
+   "heure": "13:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-120539",
+   "objet": "Collecte des points d'apport volontaire (Pav) incluant le vidage par grue des colonnes aériennes et semi-enterrées, le nettoyage associé à chaque levée, le tran",
+   "acheteur": "Communauté de Communes Marana Golo",
+   "dept": "20B",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120539",
+   "date": "2027-01-13",
+   "heure": "13:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-117586",
+   "objet": "Entretien courant des vitres",
+   "acheteur": "Communaute De Communes De La Plaine Dijonnaise",
+   "dept": "21, 89, 39, 25, 70, 71, 52",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117586",
+   "date": "2027-01-13",
+   "heure": "13:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-116684",
+   "objet": "L'exécution des prestations de nettoyage, de propreté et d'hygiène des bâtiments de l'ENS Rennes",
+   "acheteur": "ECOLE NORMALE SUPERIEURE DE RENNES",
+   "dept": "35",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116684",
+   "date": "2027-01-13",
+   "heure": "13:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-120470",
+   "objet": "SERVICE A LA COLLECTIVITE - PROPRETE URBAINE",
+   "acheteur": "COMMUNE DE BEUVRAGES",
+   "dept": "59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120470",
+   "date": "2027-01-13",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-122003",
+   "objet": "Réalisation du plan de gestion de l'Espace Naturel Sensible (Ens) de la tourbière d'Heurteauville en Seine-Maritime et des parcelles limitrophes propriétés du P",
+   "acheteur": "Département de la Seine-Maritime",
+   "dept": "76",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122003",
+   "date": "2027-01-13",
    "heure": "17:00"
   }
  ]

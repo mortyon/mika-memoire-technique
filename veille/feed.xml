@@ -4,7 +4,7 @@
   <link>https://mortyon.github.io/mika-memoire-technique/veille/</link>
   <description>Appels d'offres publics dont la date limite de dépôt tombe dans les 21 prochains jours.</description>
   <language>fr</language>
-  <lastBuildDate>Wed, 23 Dec 2026 12:27:59 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 12:36:19 +0000</lastBuildDate>
   <item>
     <title>dépôt 28/12 10:00 · MARCHÉ RELATIF AU NETTOYAGE DES LOCAUX ET DES SURFACES VITREES DES BÂTIMENTS DE LA VILLE DE CREUTZWALD · Mairie de Creutzwald</title>
     <link>https://www.boamp.fr/pages/avis/?q=idweb:26-115717</link>
@@ -503,13 +503,6 @@
     <description>Travaux préparatoires pour la rénovation du bâtiment B du Centre des Finances Publiques Rennes Magenta — SG Ministères économiques et financiers (dép. 35, 29, 22, 44, 56) — limite de dépôt : 31/12 13:00 (heure de Paris).</description>
   </item>
   <item>
-    <title>dépôt 31/12 13:00 · TRAVAUX DE MARQUAGE ET SIGNALSATION SUR INFRASTRUCTURE POUR RECHARGE DE VEHICULES ELECTRIQUES (IRVE). · TERRITOIRE ENERGIE HAUTES ALPES SYME05</title>
-    <link>https://www.boamp.fr/pages/avis/?q=idweb:26-110646</link>
-    <guid isPermaLink="false">26-110646</guid>
-    <category>travaux</category>
-    <description>TRAVAUX DE MARQUAGE ET SIGNALSATION SUR INFRASTRUCTURE POUR RECHARGE DE VEHICULES ELECTRIQUES (IRVE). — TERRITOIRE ENERGIE HAUTES ALPES SYME05 (dép. 5) — limite de dépôt : 31/12 13:00 (heure de Paris).</description>
-  </item>
-  <item>
     <title>dépôt 31/12 13:00 · Renovation Complete De La Structure Artificielle D&#x27;Escalade (Sae) du gymnase du Champ du Comte route de Bessine à 74150 Rumilly · Ville de Rumilly</title>
     <link>https://www.boamp.fr/pages/avis/?q=idweb:26-117203</link>
     <guid isPermaLink="false">26-117203</guid>
@@ -844,5 +837,12 @@
     <guid isPermaLink="false">26-115844</guid>
     <category>travaux</category>
     <description>Travaux de requalification de la place du Change – phase 3 (place du change et rue Charles Le Chauve) — COMMUNE DE COMPIEGNE (dép. 2, 60, 80) — limite de dépôt : 04/01 13:00 (heure de Paris).</description>
+  </item>
+  <item>
+    <title>dépôt 04/01 13:30 · Réalisation de prestations de nettoyage courant des locaux et des surfaces vitrées des bâtiments de la Ville de Pibrac · Ville de Pibrac</title>
+    <link>https://www.boamp.fr/pages/avis/?q=idweb:26-115922</link>
+    <guid isPermaLink="false">26-115922</guid>
+    <category>nettoyage</category>
+    <description>Réalisation de prestations de nettoyage courant des locaux et des surfaces vitrées des bâtiments de la Ville de Pibrac — Ville de Pibrac (dép. 31) — limite de dépôt : 04/01 13:30 (heure de Paris).</description>
   </item>
 </channel></rss>
