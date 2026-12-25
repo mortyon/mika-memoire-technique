@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-24T12:36:19.795347+00:00",
+ "genere_le": "2026-12-25T12:22:36.748733+00:00",
  "jours": 21,
- "count": 246,
+ "count": 256,
  "consultations": [
   {
    "theme": "nettoyage",
@@ -2461,6 +2461,106 @@
    "dept": "76",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122003",
    "date": "2027-01-13",
+   "heure": "17:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-117167",
+   "objet": "FOURNITURE ET LIVRAISON DE DENREES ALIMENTAIRES POUR LE SERVICE DE RESTAURATION",
+   "acheteur": "COMMUNE DE TROIS BASSINS",
+   "dept": "974",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117167",
+   "date": "2027-01-14",
+   "heure": "08:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-113321",
+   "objet": "Location de Matériels espaces verts (relance lot n°4 - consultation n°2026130309MVD)",
+   "acheteur": "VILLE DE SAINT NAZAIRE",
+   "dept": "44",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113321",
+   "date": "2027-01-14",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-118985",
+   "objet": "Entretien ménager des locaux du Musée savoisien à Chambéry",
+   "acheteur": "Département de la Savoie",
+   "dept": "73",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118985",
+   "date": "2027-01-14",
+   "heure": "12:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-120683",
+   "objet": "Accord-cadre de fourniture de denrées alimentaires fraîches (viandes de bœufs, veaux, agneaux).",
+   "acheteur": "CNOUS",
+   "dept": "92",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120683",
+   "date": "2027-01-14",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-117417",
+   "objet": "ACCOMPAGNEMENT ET MISE EN ŒUVRE DU PLAN DE GESTION DE L'ESPACE NATUREL SENSIBLE DES LACS-RÉSERVOIRS DU VERDON ET DE RIBOU-AMONT 2027-2030",
+   "acheteur": "Cholet Agglomération",
+   "dept": "44, 49, 72, 79, 85",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117417",
+   "date": "2027-01-14",
+   "heure": "13:15"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-120988",
+   "objet": "Entretiens des espaces verts Lyon",
+   "acheteur": "ACOSS ETABLISSEMENT PUBLIC",
+   "dept": "93, 69",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120988",
+   "date": "2027-01-14",
+   "heure": "15:30"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-114456",
+   "objet": "ACCORD-CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE POUR LES TRAVAUX DE GENIE CIVIL TELECOM ET LA FIBRE OPTIQUE",
+   "acheteur": "Communauté d'Agglomération Hénin Carvin",
+   "dept": "62",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114456",
+   "date": "2027-01-14",
+   "heure": "16:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-117819",
+   "objet": "Travaux d'entretien et d'aménagement des giratoires, de la trame verte routière (TVR) ou de tout autre espace vert du domaine de la Région sur le réseau routier",
+   "acheteur": "Région Guadeloupe",
+   "dept": "971",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117819",
+   "date": "2027-01-14",
+   "heure": "17:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-117183",
+   "objet": "Service d’élagage routier sur le territoire de la CCPOL",
+   "acheteur": "Communauté de Communes Porte Océane du Limousin",
+   "dept": "87",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117183",
+   "date": "2027-01-14",
+   "heure": "17:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-122706",
+   "objet": "Nettoyage et désinfection des réservoirs d'eau potable situés sur le périmètre d'activité de la Semidao",
+   "acheteur": "Semidao",
+   "dept": "38",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122706",
+   "date": "2027-01-14",
    "heure": "17:00"
   }
  ]
