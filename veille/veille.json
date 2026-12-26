@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-25T12:22:36.748733+00:00",
+ "genere_le": "2026-12-26T11:46:33.879812+00:00",
  "jours": 21,
- "count": 256,
+ "count": 279,
  "consultations": [
   {
    "theme": "nettoyage",
@@ -40,26 +40,6 @@
    "acheteur": "Département des Deux-Sèvres",
    "dept": "79",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113714",
-   "date": "2026-12-28",
-   "heure": "11:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-116825",
-   "objet": "Accord-cadre Travaux d'entretien et de rénovation pour le SDIS de Mayotte _ Relance",
-   "acheteur": "SDIS (976)",
-   "dept": "976",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116825",
-   "date": "2026-12-28",
-   "heure": "11:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-114063",
-   "objet": "Accord-cadre Travaux d'entretien et de rénovation pour le SDIS de Mayotte _ Relance",
-   "acheteur": "SDIS (976)",
-   "dept": "976",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114063",
    "date": "2026-12-28",
    "heure": "11:00"
   },
@@ -835,16 +815,6 @@
   },
   {
    "theme": "espaces verts",
-   "idweb": "26-110512",
-   "objet": "ACCORD-CADRE DE FOURNITURES COURANTES ET DE SERVICES -Entretien des Espaces verts du Patrimoine du Campus de l'Espace à VERNON (27)",
-   "acheteur": "CAMPUS DE L'ESPACE",
-   "dept": "27",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110512",
-   "date": "2027-01-04",
-   "heure": "12:00"
-  },
-  {
-   "theme": "espaces verts",
    "idweb": "26-112784",
    "objet": "Entretien des espaces verts de résidences du patrimoine.",
    "acheteur": "AVEYRON HABITAT SOCIETE ANONYME D'HLM",
@@ -1562,16 +1532,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118095",
    "date": "2027-01-07",
    "heure": "10:00"
-  },
-  {
-   "theme": "nettoyage",
-   "idweb": "26-110525",
-   "objet": "Relance Marché de prestations de propreté urbaine des espaces extérieurs et de nettoyage des marchés forains et alimentaires de la commune de Choisy-le-Roi",
-   "acheteur": "Mairie de Choisy-le-Roi",
-   "dept": "94, 93",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110525",
-   "date": "2027-01-07",
-   "heure": "11:00"
   },
   {
    "theme": "denrées",
@@ -2562,6 +2522,276 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122706",
    "date": "2027-01-14",
    "heure": "17:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-115916",
+   "objet": "Fourniture et livraison des denrées alimentaires pour les animaux du parc zoologique de Maubeuge",
+   "acheteur": "Ville de Maubeuge",
+   "dept": "59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115916",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-121137",
+   "objet": "Fourniture et livraison des denrées alimentaires pour les animaux du parc zoologique de Maubeuge",
+   "acheteur": "Ville de Maubeuge",
+   "dept": "59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121137",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-121052",
+   "objet": "FOURNITURE DE DENREES ALIMENTAIRE",
+   "acheteur": "Centre Hospitalier d'Ajaccio Notre Dame de la Miséricorde",
+   "dept": "20A",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121052",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-120017",
+   "objet": "Entretien des espaces verts sur le périmètre de la commune d'Olivet",
+   "acheteur": "Mairie d'Olivet - Service Commande Publique",
+   "dept": "45",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120017",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-118908",
+   "objet": "Entretien des espaces verts et du stade de football Carlos Bianchi-.",
+   "acheteur": "Commune de Bezannes",
+   "dept": "51",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118908",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-120347",
+   "objet": "Prestations d'entretien des espaces verts Zone d'activité de la Hautes Borne - Groupement de commande Villeneuve d'Ascq - Sainghin en Mélantois",
+   "acheteur": "Mairie de Villeneuve d'Ascq",
+   "dept": "59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120347",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-121276",
+   "objet": "Entretien des espaces verts sur plusieurs sites municipaux - marché réservé (EA / ESAT ou structures équivalentes)",
+   "acheteur": "Ville de Sevran",
+   "dept": "93",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121276",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-114424",
+   "objet": "Nettoyage des locaux de la CAF de Loire-Atlantique",
+   "acheteur": "44 - CAF DE LOIRE-ATLANTIQUE",
+   "dept": "44",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114424",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-117767",
+   "objet": "PRESTATION DE NETTOYAGE DE LOCAUX ET DE SURFACES VITREES POUR LES CENTRES HOSPITALIERS DU GROUPEMENT HOSPITALIER NORD DAUPHINE (GHND)",
+   "acheteur": "CH PIERRE OUDOT",
+   "dept": "38",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117767",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-117978",
+   "objet": "PRESTATIONS DE NETOYAGE ET ENTRETIEN DES BATIMENTS COMMUNAUX DE LA VILLE DE FOURMIES",
+   "acheteur": "Commune de Fourmies (59)",
+   "dept": "59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117978",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-117736",
+   "objet": "PRESTATIONS DE NETOYAGE ET ENTRETIEN DES BATIMENTS COMMUNAUX DE LA VILLE DE FOURMIES",
+   "acheteur": "Commune de Fourmies (59)",
+   "dept": "59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117736",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-117995",
+   "objet": "GROUPEMENT DE COMMANDE DE PRESTATIONS DE NETTOYAGE DES LOCAUX, DES GYMNASES ET DE LA VITRERIE DE LA VILLE ET DU CCAS DE FONTAINE",
+   "acheteur": "VILLE DE FONTAINE - CCAS DE FONTAINE - GROUPEMENT DE COMMANDES VILLE CCAS",
+   "dept": "38",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117995",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-115406",
+   "objet": "NETTOYAGE DES LOCAUX DES CENTRES HOSPITALIERS DE CARCASSONNE, DE LIMOUX, ET DE LEURS SITES EXTERNES",
+   "acheteur": "Centre Hospitalier de Carcassonne",
+   "dept": "11",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115406",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-111207",
+   "objet": "Prestations de nettoyage des locaux de l’université de Savoie Mont-Blanc (USMB) pour les locaux du campus de Jacob-Bellecombette et du siège administratif de Ch",
+   "acheteur": "Université Savoie Mont Blanc",
+   "dept": "73",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111207",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-116201",
+   "objet": "PRESTATION DE NETTOYAGE DE LOCAUX ET DE SURFACES VITREES POUR LES CENTRES HOSPITALIERS DU GROUPEMENT HOSPITALIER NORD DAUPHINE (GHND)",
+   "acheteur": "CH PIERRE OUDOT",
+   "dept": "38",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116201",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-115677",
+   "objet": "Prestation d'assurance construction pour les travaux de LESCURE au profit du Centre Hospitalier Charles Perrens Assurance Dommage-ouvrage & Constructeurs Non Ré",
+   "acheteur": "CHU BORDEAUX",
+   "dept": "33",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115677",
+   "date": "2027-01-15",
+   "heure": "12:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-110868",
+   "objet": "FOURNITURE DE DENRÉES ALIMENTAIRES POUR LA RESTAURATION COLLECTIVE DE LA VILLE DE NEMOURS",
+   "acheteur": "MAIRIE DE NEMOURS",
+   "dept": "77",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110868",
+   "date": "2027-01-15",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-116425",
+   "objet": "Entretien Des Espaces Verts Et Espaces Annexes Sur Differents Sites De La Communaute De Communes",
+   "acheteur": "Communaute De Communes Beauce Val De Loire",
+   "dept": "41",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116425",
+   "date": "2027-01-15",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-117471",
+   "objet": "Entretien des espaces verts et aménagements paysagers",
+   "acheteur": "Commune de Santeny",
+   "dept": "94, 91, 77",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117471",
+   "date": "2027-01-15",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-116426",
+   "objet": "Entretien Des Espaces Verts Et Espaces Annexes Sur Differents Sites De La Ville De Mer",
+   "acheteur": "Ville De Mer",
+   "dept": "41",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116426",
+   "date": "2027-01-15",
+   "heure": "13:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-117560",
+   "objet": "Fourniture de produits et d'équipements pour l'entretien des locaux de la Ville de Romainville",
+   "acheteur": "MAIRIE DE ROMAINVILLE",
+   "dept": "93",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117560",
+   "date": "2027-01-15",
+   "heure": "13:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-119599",
+   "objet": "Travaux d'entretien d'espaces verts et de la voirie, petits travaux de maçonnerie et nettoyage d'espaces publics sur le territoire de la commune de Marsilly",
+   "acheteur": "Commune de Marsilly",
+   "dept": "17",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119599",
+   "date": "2027-01-15",
+   "heure": "13:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-113876",
+   "objet": "Fourniture de denrées alimentaires de type épicerie et de produits réfrigérés issus de la filière crèmerie, oeufs et produits laitiers",
+   "acheteur": "Commune de Nanterre",
+   "dept": "92",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113876",
+   "date": "2027-01-15",
+   "heure": "16:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-119917",
+   "objet": "Prestations de restauration, d'entretien et de nettoyage des Espaces Naturels gérés par le Département ou propriétés départementales",
+   "acheteur": "Conseil Départemental de la Gironde",
+   "dept": "33",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119917",
+   "date": "2027-01-15",
+   "heure": "16:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-118809",
+   "objet": "Entretien des espaces verts de la Ville de Malakoff et des Centres de vacances",
+   "acheteur": "MAIRIE DE MALAKOFF",
+   "dept": "92",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118809",
+   "date": "2027-01-15",
+   "heure": "17:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-124892",
+   "objet": "Construction d'un pôle enfance sur la commune de Savignac Les Eglises Lot 1a \"Vrd - Terrain multisport\" et lot 1b \"Espaces verts\"",
+   "acheteur": "Communauté d'Agglomération du Grand Périgueux",
+   "dept": "24",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124892",
+   "date": "2027-01-15",
+   "heure": "17:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-119611",
+   "objet": "ENTRETIEN, ELAGAGE, ABATTAGE, DESSOUCHAGE DU PATRIMOINE ARBORE",
+   "acheteur": "VILLE DE CHAGNY",
+   "dept": "71",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119611",
+   "date": "2027-01-15",
+   "heure": "21:00"
   }
  ]
 }
