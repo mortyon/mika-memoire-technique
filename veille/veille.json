@@ -1,88 +1,8 @@
 {
- "genere_le": "2026-12-27T11:53:59.128070+00:00",
+ "genere_le": "2026-12-28T14:31:26.869928+00:00",
  "jours": 21,
- "count": 276,
+ "count": 271,
  "consultations": [
-  {
-   "theme": "nettoyage",
-   "idweb": "26-113299",
-   "objet": "Prestations d'entretien et de nettoyage des équipements relevant de la compétence de l'Etablissement Public Territorial Paris Est Marne et Bois",
-   "acheteur": "EPT 10 Paris Est Marne et Bois",
-   "dept": "94",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113299",
-   "date": "2026-12-29",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-115038",
-   "objet": "FOURNITURE DE MATERIAUX, QUINCAILLERIE, OUTILLAGE ET PRODUITS DIVERS DESTINES AUX TRAVAUX D'AMENAGEMENT DE MAINTENANCE ET D'ENTRETIEN ET PRESTATIONS ASSOCIEES P",
-   "acheteur": "SDIS du Pas-de-Calais",
-   "dept": "62",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115038",
-   "date": "2026-12-29",
-   "heure": "12:00"
-  },
-  {
-   "theme": "denrées",
-   "idweb": "26-116865",
-   "objet": "Achat De Denrees Alimentaires, Boissons Et Accessoires De Restauration",
-   "acheteur": "Mairie de Beziers",
-   "dept": "34",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116865",
-   "date": "2026-12-29",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-116051",
-   "objet": "Relance de la consultation n° STFR/BAD/CP/2026-08. Travaux de rénovation et d'aménagement de l'Hôtel de Police Municipale de Saint-François, Place de l'Église, ",
-   "acheteur": "Ville de Saint-François",
-   "dept": "971",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116051",
-   "date": "2026-12-29",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-113629",
-   "objet": "Travaux d'installation SSI et maintenance CH de Billom",
-   "acheteur": "CHU de Clermont-Ferrand",
-   "dept": "63",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113629",
-   "date": "2026-12-29",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-117195",
-   "objet": "Travaux de déploiement de bornes IRVE - CPAM DES HAUTES-PYRENEES",
-   "acheteur": "CPAM des HAUTES-PYRENEES",
-   "dept": "65",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117195",
-   "date": "2026-12-29",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-115444",
-   "objet": "Travaux d'aménagement et de requalification partielle du rez-de-chaussée du bâtiment 18 de l'annexe de justice située au Mesnil-Amelot (77990)",
-   "acheteur": "PREFECTURE DE POLICE DE PARIS",
-   "dept": "75, 77, 78, 91, 92, 93, 94, 95",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115444",
-   "date": "2026-12-29",
-   "heure": "13:00"
-  },
-  {
-   "theme": "denrées",
-   "idweb": "26-111693",
-   "objet": "Prestations de restauration collective",
-   "acheteur": "Chambre d'agriculture Alsace",
-   "dept": "67",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111693",
-   "date": "2026-12-30",
-   "heure": "11:00"
-  },
   {
    "theme": "travaux",
    "idweb": "26-114536",
@@ -865,16 +785,6 @@
   },
   {
    "theme": "travaux",
-   "idweb": "26-111551",
-   "objet": "Travaux de remplacement du Système de Sécurité Incendie (Ssi), mise en place d'un Système de Sonorisation de Sécurité (Sss) et Alarme menace à l'Hôtel de Région",
-   "acheteur": "Région Provence-Alpes-Côte d'Azur",
-   "dept": "13, 4, 5, 6, 83, 84",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111551",
-   "date": "2027-01-04",
-   "heure": "17:00"
-  },
-  {
-   "theme": "travaux",
    "idweb": "26-113414",
    "objet": "MARCHÉ PUBLIC DE TRAVAUX DE RESTAURATION DE LA CONCIERGERIE DE LA VILLA EPHRUSSI DE ROTHSCHILD - Lots 1, 2, 3, 4, 5, 6, 7 et 8",
    "acheteur": "Academie Des Beaux-Arts-VILLA EPHRUSSI",
@@ -990,16 +900,6 @@
    "acheteur": "Ville Amiens",
    "dept": "80",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113572",
-   "date": "2027-01-05",
-   "heure": "12:00"
-  },
-  {
-   "theme": "nettoyage",
-   "idweb": "26-111002",
-   "objet": "Prestation de nettoyage des sites gérés par La Rochelle Tourisme et Evénements",
-   "acheteur": "LA ROCHELLE TOURISME EVENEMENTS",
-   "dept": "17",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111002",
    "date": "2027-01-05",
    "heure": "12:00"
   },
@@ -1304,6 +1204,46 @@
    "heure": "11:00"
   },
   {
+   "theme": "travaux",
+   "idweb": "26-114024",
+   "objet": "Mission de maîtrise d'oeuvre pour la Rénovation Energétique et extension du Groupe scolaire Poulenc - Brassens",
+   "acheteur": "Ville de Guyancourt",
+   "dept": "78",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114024",
+   "date": "2027-01-06",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-114848",
+   "objet": "Mission de maîtrise d’œuvre portant sur les travaux d’assainissement « Ceinture Bastide » et d’aménagement sur les quais Amade et Souchet à Libourne Relance de ",
+   "acheteur": "La Cali - Service commande publique",
+   "dept": "33",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114848",
+   "date": "2027-01-06",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-112163",
+   "objet": "Travaux de petites réparations sur chaussées pour les besoins du département de la Manche",
+   "acheteur": "Département de la Manche",
+   "dept": "50",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112163",
+   "date": "2027-01-06",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-114145",
+   "objet": "Travaux de menuiseries extérieures bois",
+   "acheteur": "DAPJ.",
+   "dept": "75",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114145",
+   "date": "2027-01-06",
+   "heure": "12:00"
+  },
+  {
    "theme": "denrées",
    "idweb": "26-112852",
    "objet": "Réalisation d'actions de formation sur le thème production de repas en restauration collective - C3a pour le compte la délégation Auvergne Rhône-Alpes du Cnfpt",
@@ -1430,16 +1370,6 @@
    "acheteur": "Commune de Bagnols en Forêt (83)",
    "dept": "83",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112521",
-   "date": "2027-01-07",
-   "heure": "12:00"
-  },
-  {
-   "theme": "espaces verts",
-   "idweb": "26-111445",
-   "objet": "Marché réservé d'entretien des espaces verts de la Caf de Paris",
-   "acheteur": "75 - CAF de Paris",
-   "dept": "75",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111445",
    "date": "2027-01-07",
    "heure": "12:00"
   },
@@ -2274,6 +2204,26 @@
    "heure": "12:00"
   },
   {
+   "theme": "travaux",
+   "idweb": "26-116767",
+   "objet": "Maîtrise d'oeuvre pour les travaux de réseaux d'eau et d'assainissement",
+   "acheteur": "Communauté d'Agglomération Béziers Méditerranée",
+   "dept": "34",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116767",
+   "date": "2027-01-13",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-115995",
+   "objet": "Travaux de renouvellement et de renforcement du réseau d'eau potable (2027 - 2031)",
+   "acheteur": "GRAND ANNECY",
+   "dept": "74",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115995",
+   "date": "2027-01-13",
+   "heure": "12:00"
+  },
+  {
    "theme": "nettoyage",
    "idweb": "26-113718",
    "objet": "Prestations de service pour la propreté urbaine de la Ville de Romainville",
@@ -2402,16 +2352,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120988",
    "date": "2027-01-14",
    "heure": "15:30"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-114456",
-   "objet": "ACCORD-CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE POUR LES TRAVAUX DE GENIE CIVIL TELECOM ET LA FIBRE OPTIQUE",
-   "acheteur": "Communauté d'Agglomération Hénin Carvin",
-   "dept": "62",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114456",
-   "date": "2027-01-14",
-   "heure": "16:00"
   },
   {
    "theme": "espaces verts",
@@ -2604,16 +2544,6 @@
    "heure": "12:00"
   },
   {
-   "theme": "denrées",
-   "idweb": "26-110868",
-   "objet": "FOURNITURE DE DENRÉES ALIMENTAIRES POUR LA RESTAURATION COLLECTIVE DE LA VILLE DE NEMOURS",
-   "acheteur": "MAIRIE DE NEMOURS",
-   "dept": "77",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-110868",
-   "date": "2027-01-15",
-   "heure": "13:00"
-  },
-  {
    "theme": "espaces verts",
    "idweb": "26-116425",
    "objet": "Entretien Des Espaces Verts Et Espaces Annexes Sur Differents Sites De La Communaute De Communes",
@@ -2750,6 +2680,26 @@
    "acheteur": "Mairie de Viarmes",
    "dept": "95",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114828",
+   "date": "2027-01-15",
+   "heure": "17:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-119276",
+   "objet": "Nettoyage locaux CMPRE Flavigny",
+   "acheteur": "UG 09",
+   "dept": "54",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119276",
+   "date": "2027-01-15",
+   "heure": "17:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-121822",
+   "objet": "Nettoyage locaux CMPRE Flavigny",
+   "acheteur": "UG 09",
+   "dept": "54",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121822",
    "date": "2027-01-15",
    "heure": "17:00"
   },
