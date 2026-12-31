@@ -1,7 +1,7 @@
 {
- "genere_le": "2026-12-30T12:56:57.327610+00:00",
+ "genere_le": "2026-12-31T13:15:29.709796+00:00",
  "jours": 21,
- "count": 286,
+ "count": 288,
  "consultations": [
   {
    "theme": "travaux",
@@ -195,16 +195,6 @@
   },
   {
    "theme": "travaux",
-   "idweb": "26-112336",
-   "objet": "Rénovation énergétique de deux bâtiments DARCY et BOUGUER et de la chaufferie attenante de l’Université Gustave Eiffel – Campus de Nantes à BOUGUENAIS (44)",
-   "acheteur": "Université Gustave Eiffel",
-   "dept": "44, 49, 56, 77, 85",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112336",
-   "date": "2027-01-04",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
    "idweb": "26-112604",
    "objet": "Travaux de mise en sécurité de falaise et de talus aval du réseau routier départemental de la Lozère",
    "acheteur": "Département de la Lozère",
@@ -300,16 +290,6 @@
    "acheteur": "Mairie du Plessis Robinson",
    "dept": "92, 75, 93, 94",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117648",
-   "date": "2027-01-04",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-112848",
-   "objet": "Centre de tri Construction d'un auvent de stockage pour balles de papier et rénovation de la toiture Lot 3 : Rénovation couverture bâtiment principal",
-   "acheteur": "Communauté d'agglomération du Boulonnais",
-   "dept": "62",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112848",
    "date": "2027-01-04",
    "heure": "13:00"
   },
@@ -452,16 +432,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119993",
    "date": "2027-01-04",
    "heure": "14:00"
-  },
-  {
-   "theme": "espaces verts",
-   "idweb": "26-111906",
-   "objet": "Entretien des espaces verts des 3 Cimetières de Wattrelos",
-   "acheteur": "Commune de WATTRELOS",
-   "dept": "59",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-111906",
-   "date": "2027-01-04",
-   "heure": "17:00"
   },
   {
    "theme": "nettoyage",
@@ -745,16 +715,6 @@
   },
   {
    "theme": "travaux",
-   "idweb": "26-113111",
-   "objet": "Travaux De Desamiantage",
-   "acheteur": "Ville de Manosque",
-   "dept": "4",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113111",
-   "date": "2027-01-05",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
    "idweb": "26-118131",
    "objet": "Maitrise d'oeuvre pour la rénovation de l'école municipale et extension/rénovation de la cantine scolaire de la commune de La Chapelle des Pots (17100)",
    "acheteur": "La SEMDAS mandataire agit au nom et pour le compte de la commune de La Chapelle des Pots.",
@@ -945,16 +905,6 @@
   },
   {
    "theme": "travaux",
-   "idweb": "26-112163",
-   "objet": "Travaux de petites réparations sur chaussées pour les besoins du département de la Manche",
-   "acheteur": "Département de la Manche",
-   "dept": "50",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112163",
-   "date": "2027-01-06",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
    "idweb": "26-114145",
    "objet": "Travaux de menuiseries extérieures bois",
    "acheteur": "DAPJ.",
@@ -982,16 +932,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114495",
    "date": "2027-01-06",
    "heure": "12:30"
-  },
-  {
-   "theme": "denrées",
-   "idweb": "26-112852",
-   "objet": "Réalisation d'actions de formation sur le thème production de repas en restauration collective - C3a pour le compte la délégation Auvergne Rhône-Alpes du Cnfpt",
-   "acheteur": "Cnfpt - Délégation Auvergne Rhône Alpes",
-   "dept": "69, 1, 38, 26, 7, 42",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112852",
-   "date": "2027-01-06",
-   "heure": "13:00"
   },
   {
    "theme": "nettoyage",
@@ -1070,16 +1010,6 @@
    "acheteur": "Commune De Saint Maximin",
    "dept": "60",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116515",
-   "date": "2027-01-06",
-   "heure": "13:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-113195",
-   "objet": "Accord-cadre à bons de commande relatif aux travaux d'entretien et de réfection de la voirie du Parc de Maisons-Laffitte",
-   "acheteur": "Association Syndicale Autorisée du Parc de Maisons-Laffitte",
-   "dept": "78, 75, 77, 91",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113195",
    "date": "2027-01-06",
    "heure": "13:00"
   },
@@ -1214,16 +1144,6 @@
    "heure": "14:00"
   },
   {
-   "theme": "travaux",
-   "idweb": "26-112213",
-   "objet": "ASSURANCES - PATRIMOINE BATI - Souscription d'un contrat d'assurance dommage ouvrage pour l'opération de réhabilitation de l'Espace 3000 à Hyères",
-   "acheteur": "Commune d'Hyères",
-   "dept": "83, 13, 30, 6",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112213",
-   "date": "2027-01-06",
-   "heure": "15:30"
-  },
-  {
    "theme": "denrées",
    "idweb": "26-117758",
    "objet": "FOURNITURE DE DENREES ALIMENTAIRES - FRUITS ET LEGUMES (2 LOTS) POUR LA VILLE DE GRAND-QUEVILLY",
@@ -1274,6 +1194,16 @@
    "heure": "17:00"
   },
   {
+   "theme": "travaux",
+   "idweb": "26-118369",
+   "objet": "Travaux d’étanchéité, d’isolation et de sécurisation de la toiture principale du Palais des Sports - 81 rue Raymond Teisseire 13009 Marseille",
+   "acheteur": "Ville de Marseille",
+   "dept": "13",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118369",
+   "date": "2027-01-06",
+   "heure": "17:00"
+  },
+  {
    "theme": "nettoyage",
    "idweb": "26-118039",
    "objet": "Remplacement et/ou réparation de pare-brise, vitres et portes vitrées latérales et lunette arrière pour les véhicules du Département de Vaucluse",
@@ -1292,6 +1222,26 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116144",
    "date": "2027-01-06",
    "heure": "18:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-119379",
+   "objet": "Travaux quai Paul Boudet - Réfection du cheminement piétons Tranche 3 entre le Pont Vieux et la rue Sainte-Anne.",
+   "acheteur": "VILLE DE LAVAL",
+   "dept": "53",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119379",
+   "date": "2027-01-07",
+   "heure": "00:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-119470",
+   "objet": "Travaux de génie civil pour l'aménagement de 4 Points d'Apports Volontaires, communes de Biguglia, Borgo, Lucciana et Monte",
+   "acheteur": "Communauté de Communes Marana Golo",
+   "dept": "20B",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119470",
+   "date": "2027-01-07",
+   "heure": "09:00"
   },
   {
    "theme": "nettoyage",
@@ -1370,16 +1320,6 @@
    "acheteur": "Les Eaux de Mayotte (976)",
    "dept": "976",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117168",
-   "date": "2027-01-07",
-   "heure": "13:00"
-  },
-  {
-   "theme": "nettoyage",
-   "idweb": "26-112366",
-   "objet": "Prestations de propreté et d’entretien des espaces de la Cité internationale de la langue française – Château de Villers-Cotterêts",
-   "acheteur": "Centre des monuments nationaux",
-   "dept": "2",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112366",
    "date": "2027-01-07",
    "heure": "13:00"
   },
@@ -1540,16 +1480,6 @@
    "acheteur": "Ville de Septèmes-les-Vallons",
    "dept": "13",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114869",
-   "date": "2027-01-08",
-   "heure": "14:00"
-  },
-  {
-   "theme": "nettoyage",
-   "idweb": "26-124557",
-   "objet": "Le contrat a pour objet le nettoyage des locaux de l'IMFPA La présente consultation constitue la reprise de la consultation n°S-PF-1903498, relative au même mar",
-   "acheteur": "IMFPA",
-   "dept": "972",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124557",
    "date": "2027-01-08",
    "heure": "14:00"
   },
@@ -2684,6 +2614,26 @@
    "heure": "17:00"
   },
   {
+   "theme": "travaux",
+   "idweb": "26-115557",
+   "objet": "Misson de MOE pour la réhabilitation du Jardin d'Essai",
+   "acheteur": "Société d'Economie Mixte d'Aménagement des Antilles Guyane",
+   "dept": "971",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115557",
+   "date": "2027-01-15",
+   "heure": "17:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-118668",
+   "objet": "Misson de MOE pour la réhabilitation du Jardin d'Essai",
+   "acheteur": "Société d'Economie Mixte d'Aménagement des Antilles Guyane",
+   "dept": "971",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118668",
+   "date": "2027-01-15",
+   "heure": "17:00"
+  },
+  {
    "theme": "nettoyage",
    "idweb": "26-117301",
    "objet": "Marché de prestations d'exploitation du restaurant administratif de Toulouse Rangueil (fabrication sur place en liaison chaude, service, encaissement et entreti",
@@ -2712,6 +2662,16 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122136",
    "date": "2027-01-18",
    "heure": "11:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-122331",
+   "objet": "2026AVN0080 - Prestations de nettoyage des espaces publics du centre-ville et périphérique durant toute l'année, de nettoyage spécifique pendant le Festival d'A",
+   "acheteur": "Ville d'Avignon",
+   "dept": "84",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122331",
+   "date": "2027-01-18",
+   "heure": "11:30"
   },
   {
    "theme": "denrées",
@@ -2814,6 +2774,16 @@
    "heure": "12:00"
   },
   {
+   "theme": "travaux",
+   "idweb": "26-117957",
+   "objet": "AOO - Mission de maîtrise d'oeuvre pour travaux de reprises structurelles du bâtiment H du Centre Hospitalier Jura Sud - Site de Lons-le-Saunier",
+   "acheteur": "Centre Hospitalier Jura Sud",
+   "dept": "39",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117957",
+   "date": "2027-01-19",
+   "heure": "12:00"
+  },
+  {
    "theme": "denrées",
    "idweb": "26-123959",
    "objet": "PRESTATIONS DE MAINTENANCE DES EQUIPEMENTS DE RESTAURATION COLLECTIVE ET FOURNITURES ASSOCIEES-.",
@@ -2862,6 +2832,56 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123876",
    "date": "2027-01-19",
    "heure": "15:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-116341",
+   "objet": "Travaux de démolition partielle ou totale du patrimoine bâti communautaire",
+   "acheteur": "Communauté d'Agglomération Sophia Antipolis",
+   "dept": "6, 83, 13, 75",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116341",
+   "date": "2027-01-20",
+   "heure": "11:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-121764",
+   "objet": "Prestations de restauration collective pour les besoins des résidences du CCAS de Calais",
+   "acheteur": "CCAS de Calais",
+   "dept": "62, 59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121764",
+   "date": "2027-01-20",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-121256",
+   "objet": "Entretien des espaces verts",
+   "acheteur": "Ville de Saint Julien de Concelles",
+   "dept": "44",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121256",
+   "date": "2027-01-20",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-123368",
+   "objet": "Accord cadre à bon de commande en groupement de commande Travaux de fauchage et d'élagage sur la voie verte, les voiries communales et communautaires de l'Oisan",
+   "acheteur": "Communauté de communes de l'Oisans",
+   "dept": "38",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123368",
+   "date": "2027-01-20",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-120240",
+   "objet": "TONTE DES ESPACES VERTS DE LA COMMUNE DE FLORANGE",
+   "acheteur": "Mairie de Florange",
+   "dept": "57",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120240",
+   "date": "2027-01-20",
+   "heure": "17:00"
   }
  ]
 }
