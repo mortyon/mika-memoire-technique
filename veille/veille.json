@@ -1,18 +1,8 @@
 {
- "genere_le": "2026-12-31T13:15:29.709796+00:00",
+ "genere_le": "2027-01-01T13:46:32.570250+00:00",
  "jours": 21,
- "count": 288,
+ "count": 295,
  "consultations": [
-  {
-   "theme": "travaux",
-   "idweb": "26-112711",
-   "objet": "Travaux d'aménagements de surface et de végétalisation du parvis du groupe scolaire",
-   "acheteur": "SPLA RIVIERA FRANCAISE AMENAGEMENT",
-   "dept": "6, 4, 5, 83, 84",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112711",
-   "date": "2027-01-04",
-   "heure": "10:00"
-  },
   {
    "theme": "travaux",
    "idweb": "26-114479",
@@ -190,16 +180,6 @@
    "acheteur": "Centre Hospitalier de l&#039;Agglomération de Nevers",
    "dept": "58",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115915",
-   "date": "2027-01-04",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-112604",
-   "objet": "Travaux de mise en sécurité de falaise et de talus aval du réseau routier départemental de la Lozère",
-   "acheteur": "Département de la Lozère",
-   "dept": "48",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112604",
    "date": "2027-01-04",
    "heure": "12:00"
   },
@@ -1254,14 +1234,14 @@
    "heure": "10:00"
   },
   {
-   "theme": "denrées",
-   "idweb": "26-112521",
-   "objet": "ACCORD-CADRE MONO-ATTRIBUTAIRE A BONS DE COMMANDE DE FOURNITURES DE DENREES ALIMENTAIRES POUR LA COMMUNE DE BAGNOLS-EN-FORET",
-   "acheteur": "Commune de Bagnols en Forêt (83)",
-   "dept": "83",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112521",
+   "theme": "travaux",
+   "idweb": "26-116236",
+   "objet": "LOT 1 - Marché de prestations intellectuelles de MOE, CT et CSPS pour la réhabilitation de la résidence « LE PRÉ SAINT GERMAIN » à NAVARRENX",
+   "acheteur": "ÉNÉAL",
+   "dept": "64",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116236",
    "date": "2027-01-07",
-   "heure": "12:00"
+   "heure": "11:00"
   },
   {
    "theme": "espaces verts",
@@ -1290,6 +1270,16 @@
    "acheteur": "URSSAF ALSACE",
    "dept": "21, 71, 89, 58",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117218",
+   "date": "2027-01-07",
+   "heure": "12:00"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-114005",
+   "objet": "Maîtrise d'oeuvre rénovation ouvrages d'art",
+   "acheteur": "Ouest Aveyron Communauté",
+   "dept": "12",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-114005",
    "date": "2027-01-07",
    "heure": "12:00"
   },
@@ -1804,16 +1794,6 @@
    "heure": "15:00"
   },
   {
-   "theme": "travaux",
-   "idweb": "26-112553",
-   "objet": "Travaux d'entretien de la voirie Niveau 1 - Lots 2 et 3",
-   "acheteur": "Metropole Rouen Normandie",
-   "dept": "76",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112553",
-   "date": "2027-01-11",
-   "heure": "16:00"
-  },
-  {
    "theme": "denrées",
    "idweb": "26-119131",
    "objet": "Autorisation d'occupation temporaire du domaine public - Installation et exploitation de distributeurs automatiques de boissons et denrées alimentaires",
@@ -2192,6 +2172,16 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-125441",
    "date": "2027-01-14",
    "heure": "08:30"
+  },
+  {
+   "theme": "travaux",
+   "idweb": "26-116576",
+   "objet": "Routes départementales des Landes : Enrobés et Travaux annexes",
+   "acheteur": "Département des Landes",
+   "dept": "40",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116576",
+   "date": "2027-01-14",
+   "heure": "10:00"
   },
   {
    "theme": "espaces verts",
@@ -2881,6 +2871,86 @@
    "dept": "57",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120240",
    "date": "2027-01-20",
+   "heure": "17:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-122995",
+   "objet": "ACCORD-CADRE - REGIME SABLAIS - ACHAT DE DENRÉES ALIMENTAIRES POUR LA RESTAURATION SCOLAIRE ET LES ACCUEILS DE LOISIRS MUNICIPAUX",
+   "acheteur": "Ville des Sables d'Olonne",
+   "dept": "85",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122995",
+   "date": "2027-01-21",
+   "heure": "12:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-122141",
+   "objet": "Restauration collective pour les établissements petite enfance de Mâconnais Beaujolais Agglomération - Relance",
+   "acheteur": "Mâconnais Beaujolais Agglomération",
+   "dept": "71",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122141",
+   "date": "2027-01-21",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-121331",
+   "objet": "ENTRETIEN DES ESPACES VERTS DU VENDEOPOLE ET AUTRES SITES DE LA COMMUNAUTE DE COMMUNES SUD VENDEE LITTORAL - 4 LOTS",
+   "acheteur": "Communauté de Communes Sud Vendée Littoral",
+   "dept": "85",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121331",
+   "date": "2027-01-21",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-120970",
+   "objet": "ENTRETIEN DES ESPACES VERTS",
+   "acheteur": "Ville de Saint Sébastien sur Loire",
+   "dept": "44, 85, 49, 56",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120970",
+   "date": "2027-01-21",
+   "heure": "12:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-122540",
+   "objet": "MARCHÉ DE FOURNITURE DE DENRÉES ALIMENTAIRES ISSUES DE L'AGRICULTURE BIOLOGIQUE DU CCAS DES HERBIERS",
+   "acheteur": "CCAS de la ville des Herbiers",
+   "dept": "85",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122540",
+   "date": "2027-01-21",
+   "heure": "13:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-115395",
+   "objet": "Fourniture de fruits frais 1ère gamme BIO et de légumes 4ème et 5ème gamme BIO pour le fonctionnement des services de restauration de la Ville de Lille et ses c",
+   "acheteur": "Mairie de Lille",
+   "dept": "59, 62",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115395",
+   "date": "2027-01-21",
+   "heure": "14:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-115785",
+   "objet": "Acquisition de Mobilier Scolaire - Restauration collective - Hébergement - Du 15 juin 2027 au 14 juin 2028 renouvelable 3 fois",
+   "acheteur": "Ville du Mans",
+   "dept": "72",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115785",
+   "date": "2027-01-21",
+   "heure": "17:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-117263",
+   "objet": "Acquisition de Mobilier Scolaire - Restauration collective - Hébergement - Du 15 juin 2027 au 14 juin 2028 renouvelable 3 fois",
+   "acheteur": "Ville du Mans",
+   "dept": "72",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117263",
+   "date": "2027-01-21",
    "heure": "17:00"
   }
  ]
