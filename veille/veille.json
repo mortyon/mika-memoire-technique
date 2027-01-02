@@ -1,7 +1,7 @@
 {
- "genere_le": "2027-01-01T13:46:32.570250+00:00",
+ "genere_le": "2027-01-02T12:23:33.886743+00:00",
  "jours": 21,
- "count": 295,
+ "count": 310,
  "consultations": [
   {
    "theme": "travaux",
@@ -62,26 +62,6 @@
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119723",
    "date": "2027-01-04",
    "heure": "11:30"
-  },
-  {
-   "theme": "denrées",
-   "idweb": "26-112907",
-   "objet": "Fourniture et livraison de denrées alimentaires - Lots 3 et 12 (relance)",
-   "acheteur": "Conseil Départemental de l'Essonne",
-   "dept": "91, 92, 93, 94, 95, 78, 77, 75",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112907",
-   "date": "2027-01-04",
-   "heure": "12:00"
-  },
-  {
-   "theme": "espaces verts",
-   "idweb": "26-112784",
-   "objet": "Entretien des espaces verts de résidences du patrimoine.",
-   "acheteur": "AVEYRON HABITAT SOCIETE ANONYME D'HLM",
-   "dept": "12, 15, 30, 31, 34, 46, 48, 81, 82",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112784",
-   "date": "2027-01-04",
-   "heure": "12:00"
   },
   {
    "theme": "espaces verts",
@@ -590,16 +570,6 @@
    "acheteur": "Ville de L'Isle-Adam",
    "dept": "95",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-113701",
-   "date": "2027-01-05",
-   "heure": "12:00"
-  },
-  {
-   "theme": "travaux",
-   "idweb": "26-112811",
-   "objet": "MISSIONS D'INSPECTIONS TELEVISEES ET DE CONTROLES DE RECEPTION DE TRAVAUX DE MISE EN CONFORMITE ET DE REHABILITATION DES RESEAUX D'ASSAINISSEMENT",
-   "acheteur": "COMMUNAUTE D'AGGLOMERATION DE MARNE ET GONDOIRE",
-   "dept": "77",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112811",
    "date": "2027-01-05",
    "heure": "12:00"
   },
@@ -1284,6 +1254,16 @@
    "heure": "12:00"
   },
   {
+   "theme": "travaux",
+   "idweb": "26-115058",
+   "objet": "Marché de travaux pour la reconfiguration des rampes d'accès et les réparations structurelles du parking Grand'Place à Arras (4 lots)",
+   "acheteur": "Communauté Urbaine d'Arras",
+   "dept": "62",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115058",
+   "date": "2027-01-07",
+   "heure": "12:00"
+  },
+  {
    "theme": "espaces verts",
    "idweb": "26-114791",
    "objet": "ETUDE DE SCENARII SUR LE DEVENIR DE L'ETANG DE L'ESPACE NATUREL DU DOMAINE DE CAREIL (COMMUNES D'IFFENDIC ET DE MONTERFIL)",
@@ -1860,16 +1840,6 @@
    "acheteur": "Service Départemental d'Incendie et de Secours du Var (SDIS du Var)",
    "dept": "83",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117781",
-   "date": "2027-01-12",
-   "heure": "12:00"
-  },
-  {
-   "theme": "espaces verts",
-   "idweb": "26-112893",
-   "objet": "Prestations d'entretien du patrimoine arboricole pour les établissements du GHT 78 Sud et d’entretien des espaces verts pour le Centre Hospitalier de Plaisir",
-   "acheteur": "CENTRE HOSPITALIER DE VERSAILLES",
-   "dept": "75, 77, 78, 91, 92, 93, 94, 95",
-   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-112893",
    "date": "2027-01-12",
    "heure": "12:00"
   },
@@ -2694,6 +2664,16 @@
    "heure": "12:00"
   },
   {
+   "theme": "nettoyage",
+   "idweb": "26-123059",
+   "objet": "PRESTATION DE NETTOYAGE DE DIVERS BATIMENTS DEPARTEMENTAUX DU MORBIHAN",
+   "acheteur": "Conseil Départemental du Morbihan",
+   "dept": "56",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123059",
+   "date": "2027-01-18",
+   "heure": "12:00"
+  },
+  {
    "theme": "espaces verts",
    "idweb": "26-118769",
    "objet": "Marché réservé d'entretien des espaces verts",
@@ -2951,6 +2931,176 @@
    "dept": "72",
    "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117263",
    "date": "2027-01-21",
+   "heure": "17:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-124018",
+   "objet": "ACHAT ET LIVRAISON DE DENREES ALIMENTAIRES 2027 - COMMUNE DE SAINTE-ROSE",
+   "acheteur": "Mairie de Sainte-Rose",
+   "dept": "974",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-124018",
+   "date": "2027-01-22",
+   "heure": "09:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-116180",
+   "objet": "Entretien des espaces verts et toitures végétalisées des sites de la Région",
+   "acheteur": "Région Auvergne-Rhône-Alpes",
+   "dept": "69, 63",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116180",
+   "date": "2027-01-22",
+   "heure": "11:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-116459",
+   "objet": "MARCHÉ DE PROPRETÉ URBAINE NETTOYAGE DES REVÊTEMENTS EN PIERRES NATURELLES",
+   "acheteur": "MAIRIE AULNAY SOUS BOIS",
+   "dept": "93",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-116459",
+   "date": "2027-01-22",
+   "heure": "11:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-122689",
+   "objet": "MAINTENANCE DES EQUIPEMENTS DE RESTAURATION COLLECTIVE ET FOURNITURE DE PIECES DETACHEES",
+   "acheteur": "COMMUNAUTE d'AGGLOMERATION DU PAYS DE L'OR",
+   "dept": "34",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-122689",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-121703",
+   "objet": "Fourniture de Fruits et légumes crus et cuits 4ème et 5ème gamme pour 9 établissements du GHT Hôpitaux Publics Grand Lille",
+   "acheteur": "CHU de Lille - ES du GHT HPGL",
+   "dept": "59",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121703",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-117022",
+   "objet": "Entretien d'espaces verts Ville de Nantes",
+   "acheteur": "VILLE DE NANTES",
+   "dept": "44",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-117022",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-118592",
+   "objet": "Entretien d'espaces verts Ville de Nantes",
+   "acheteur": "VILLE DE NANTES",
+   "dept": "44",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118592",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-118713",
+   "objet": "Cela concerne l’entretien des espaces verts de la commune de SAINT PIERRE DU PERRAY (ne sont pas compris dans les surfaces les ronds-points et les massifs fleur",
+   "acheteur": "MAIRIE SAINT PIERRE DU PERRAY",
+   "dept": "91",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118713",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-123014",
+   "objet": "Entretien d'espaces verts Ville de Nantes",
+   "acheteur": "VILLE DE NANTES",
+   "dept": "44",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123014",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-118628",
+   "objet": "Entretien des espaces verts de la commune de Saint-Pierre-du-Perray",
+   "acheteur": "MAIRIE DE SAINT-PIERRE-DU-PERRAY",
+   "dept": "91",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-118628",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-120691",
+   "objet": "Marché d’entretien et de maintenance des espaces verts, d’abattages et d’essouchages pour l’ensemble des sites du groupe hospitalo-universitaire AP-HP. Sorbonne",
+   "acheteur": "ASSISTANCE PUBLIQUE HOPITAUX DE PARIS",
+   "dept": "75, 95",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120691",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "nettoyage",
+   "idweb": "26-115468",
+   "objet": "Fourniture de pièces détachées- dépannage-entretien-réparation des véhicules de la Ville de Vitrolles",
+   "acheteur": "Commune de Vitrolles",
+   "dept": "13",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-115468",
+   "date": "2027-01-22",
+   "heure": "12:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-120956",
+   "objet": "Entretien des espaces verts et nettoyage des parkings du Centre de Réadaptation La Tourmaline",
+   "acheteur": "UGECAM Bretagne Pays de La Loire",
+   "dept": "44",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120956",
+   "date": "2027-01-22",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-119355",
+   "objet": "Marché relatif à l'établissement d'un plan de gestion des espaces naturels du Port Autonome de Strasbourg",
+   "acheteur": "Port autonome de Strasbourg",
+   "dept": "67",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-119355",
+   "date": "2027-01-22",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-121611",
+   "objet": "Travaux d'entretien et petits travaux sur les espaces verts de la ville de Villeurbanne",
+   "acheteur": "Ville de Villeurbanne",
+   "dept": "69",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-121611",
+   "date": "2027-01-22",
+   "heure": "13:00"
+  },
+  {
+   "theme": "espaces verts",
+   "idweb": "26-123639",
+   "objet": "ELAGAGE DES ARBRES DE LA DIRECTION DES ROUTES POUR LE SUD DU DEPARTEMENT (PÔLES ROUTIERS SALIES-AURIGNAC-BOULOGNE/GESSE-ST GAUDENS-LUCHON)",
+   "acheteur": "Conseil départemental de la Haute-Garonne",
+   "dept": "31",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-123639",
+   "date": "2027-01-22",
+   "heure": "16:00"
+  },
+  {
+   "theme": "denrées",
+   "idweb": "26-120257",
+   "objet": "MARCHE PUBLIC DE FOURNITURES DE DENREES ALIMENTAIRES POUR LA RESTAURATION COLLECTIVE DE LA CAISSE DES ECOLES DE LA VILLE DE SAINTE-ROSE (GUADELOUPE)",
+   "acheteur": "Ville de Sainte-Rose",
+   "dept": "971",
+   "url": "https://www.boamp.fr/pages/avis/?q=idweb:26-120257",
+   "date": "2027-01-22",
    "heure": "17:00"
   }
  ]
